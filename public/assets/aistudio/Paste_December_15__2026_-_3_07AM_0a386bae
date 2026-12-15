@@ -1,0 +1,3257 @@
+Complete Directory Structure:
+
+└── ./
+    └── WalletApp
+        ├── app
+        │   └── src
+        │       └── main
+        │           ├── java
+        │           │   └── com
+        │           │       └── placeholder
+        │           │           └── wallet
+        │           │               ├── AuthScreens.kt ✓
+        │           │               ├── Components.kt ✓
+        │           │               ├── HomeScreen.kt ✓
+        │           │               ├── LoadScreens.kt ✓
+        │           │               ├── MainActivity.kt ✓
+        │           │               ├── MenuAdminScreens.kt ✓
+        │           │               ├── Models.kt ✓
+        │           │               ├── Nav.kt ✓
+        │           │               ├── ProfileScreens.kt ✓
+        │           │               ├── QrScreens.kt ✓
+        │           │               ├── Repository.kt ✓
+        │           │               ├── SendScreens.kt ✓
+        │           │               ├── StatementScreens.kt ✓
+        │           │               ├── Theme.kt ✓
+        │           │               ├── Utils.kt ✓
+        │           │               └── WalletViewModel.kt ✓
+        │           ├── res
+        │           │   ├── drawable
+        │           │   │   ├── ic_about_us.xml ✓
+        │           │   │   ├── ic_admin.xml ✓
+        │           │   │   ├── ic_airlines.xml ✓
+        │           │   │   ├── ic_appearance.xml ✓
+        │           │   │   ├── ic_atm_withdraw.xml ✓
+        │           │   │   ├── ic_back.xml ✓
+        │           │   │   ├── ic_backspace.xml ✓
+        │           │   │   ├── ic_bank_accounts.xml ✓
+        │           │   │   ├── ic_bank_transfer.xml ✓
+        │           │   │   ├── ic_become_merchant.xml ✓
+        │           │   │   ├── ic_bell.xml ✓
+        │           │   │   ├── ic_biometric.xml ✓
+        │           │   │   ├── ic_bus_ticket.xml ✓
+        │           │   │   ├── ic_business_accounts.xml ✓
+        │           │   │   ├── ic_business_qr_request.xml ✓
+        │           │   │   ├── ic_card_domestic.xml ✓
+        │           │   │   ├── ic_card_international.xml ✓
+        │           │   │   ├── ic_cash_points.xml ✓
+        │           │   │   ├── ic_cashpoint.xml ✓
+        │           │   │   ├── ic_change_mpin.xml ✓
+        │           │   │   ├── ic_chatbot.xml ✓
+        │           │   │   ├── ic_check_circle.xml ✓
+        │           │   │   ├── ic_chevron_down.xml ✓
+        │           │   │   ├── ic_chevron_right.xml ✓
+        │           │   │   ├── ic_clear_circle.xml ✓
+        │           │   │   ├── ic_close.xml ✓
+        │           │   │   ├── ic_contact_us.xml ✓
+        │           │   │   ├── ic_contacts.xml ✓
+        │           │   │   ├── ic_create_customer.xml ✓
+        │           │   │   ├── ic_credit_arrow.xml ✓
+        │           │   │   ├── ic_credit_card.xml ✓
+        │           │   │   ├── ic_customer_support.xml ✓
+        │           │   │   ├── ic_data_voice_pack.xml ✓
+        │           │   │   ├── ic_debit_arrow.xml ✓
+        │           │   │   ├── ic_devices.xml ✓
+        │           │   │   ├── ic_download.xml ✓
+        │           │   │   ├── ic_easyloan.xml ✓
+        │           │   │   ├── ic_edit_pencil.xml ✓
+        │           │   │   ├── ic_education_fee.xml ✓
+        │           │   │   ├── ic_electricity.xml ✓
+        │           │   │   ├── ic_email_tab.xml ✓
+        │           │   │   ├── ic_emi.xml ✓
+        │           │   │   ├── ic_escrow.xml ✓
+        │           │   │   ├── ic_events.xml ✓
+        │           │   │   ├── ic_export_excel.xml ✓
+        │           │   │   ├── ic_export_pdf.xml ✓
+        │           │   │   ├── ic_eye_hidden.xml ✓
+        │           │   │   ├── ic_eye_open.xml ✓
+        │           │   │   ├── ic_faq_bubble.xml ✓
+        │           │   │   ├── ic_filter.xml ✓
+        │           │   │   ├── ic_flash_off.xml ✓
+        │           │   │   ├── ic_flash_on.xml ✓
+        │           │   │   ├── ic_gallery.xml ✓
+        │           │   │   ├── ic_get_support.xml ✓
+        │           │   │   ├── ic_govt_payment.xml ✓
+        │           │   │   ├── ic_help_faq.xml ✓
+        │           │   │   ├── ic_history.xml ✓
+        │           │   │   ├── ic_hotels.xml ✓
+        │           │   │   ├── ic_info.xml ✓
+        │           │   │   ├── ic_insurance_business.xml ✓
+        │           │   │   ├── ic_insurance_health.xml ✓
+        │           │   │   ├── ic_insurance_life.xml ✓
+        │           │   │   ├── ic_internet_banking.xml ✓
+        │           │   │   ├── ic_internet.xml ✓
+        │           │   │   ├── ic_intl_airlines.xml ✓
+        │           │   │   ├── ic_investment.xml ✓
+        │           │   │   ├── ic_khanepani.xml ✓
+        │           │   │   ├── ic_language.xml ✓
+        │           │   │   ├── ic_lm_entrance.xml ✓
+        │           │   │   ├── ic_load_money.xml ✓
+        │           │   │   ├── ic_load_via_card.xml ✓
+        │           │   │   ├── ic_logo.xml ✓
+        │           │   │   ├── ic_logout.xml ✓
+        │           │   │   ├── ic_mastercard.xml ✓
+        │           │   │   ├── ic_mero_share.xml ✓
+        │           │   │   ├── ic_mobile_tab.xml ✓
+        │           │   │   ├── ic_more_circle.xml ✓
+        │           │   │   ├── ic_movies.xml ✓
+        │           │   │   ├── ic_my_information.xml ✓
+        │           │   │   ├── ic_my_payments.xml ✓
+        │           │   │   ├── ic_nav_home.xml ✓
+        │           │   │   ├── ic_nav_more.xml ✓
+        │           │   │   ├── ic_nav_qr.xml ✓
+        │           │   │   ├── ic_nav_statement.xml ✓
+        │           │   │   ├── ic_nav_support.xml ✓
+        │           │   │   ├── ic_nepse_tools.xml ✓
+        │           │   │   ├── ic_nid.xml ✓
+        │           │   │   ├── ic_notice.xml ✓
+        │           │   │   ├── ic_notifications.xml ✓
+        │           │   │   ├── ic_ntag_request.xml ✓
+        │           │   │   ├── ic_ntag_topup.xml ✓
+        │           │   │   ├── ic_offers.xml ✓
+        │           │   │   ├── ic_offline_payment.xml ✓
+        │           │   │   ├── ic_plus.xml ✓
+        │           │   │   ├── ic_point.xml ✓
+        │           │   │   ├── ic_raise_issue.xml ✓
+        │           │   │   ├── ic_remittance.xml ✓
+        │           │   │   ├── ic_request_money.xml ✓
+        │           │   │   ├── ic_reward.xml ✓
+        │           │   │   ├── ic_rewards.xml ✓
+        │           │   │   ├── ic_schedule_payment.xml ✓
+        │           │   │   ├── ic_search.xml ✓
+        │           │   │   ├── ic_send_money.xml ✓
+        │           │   │   ├── ic_share.xml ✓
+        │           │   │   ├── ic_sim_order.xml ✓
+        │           │   │   ├── ic_speaker_request.xml ✓
+        │           │   │   ├── ic_split_payment.xml ✓
+        │           │   │   ├── ic_tariffs.xml ✓
+        │           │   │   ├── ic_topup_data.xml ✓
+        │           │   │   ├── ic_transaction_limits.xml ✓
+        │           │   │   ├── ic_txn_paid.xml ✓
+        │           │   │   ├── ic_txn_transfer.xml ✓
+        │           │   │   ├── ic_unionpay.xml ✓
+        │           │   │   ├── ic_update.xml ✓
+        │           │   │   ├── ic_verified.xml ✓
+        │           │   │   ├── ic_visa.xml ✓
+        │           │   │   └── ic_wallet.xml ✓
+        │           │   └── values
+        │           │       ├── strings.xml ✓
+        │           │       └── themes.xml ✓
+        │           └── AndroidManifest.xml ✓
+        ├── AGENT_PROMPT.md ✓
+        ├── ICON_LIST.md ✓
+        ├── icons.txt ✓
+        └── README.md ✓
+
+
+
+--- WalletApp/AGENT_PROMPT.md ---
+
+# Prompt for the AI coding agent
+
+Copy everything below into your AI coding agent. Attach: (1) the PDF of 30 labeled screenshots (or the 30 images), (2) the `WalletApp.zip` starter project, (3) your icon files named as in `ICON_LIST.md`.
+
+---
+
+You are a senior Android engineer and UI designer. I'm attaching:
+1. A PDF with 30 screenshots of a wallet app (the look is inspired by eSewa). Each page is one screen with its file name written underneath.
+2. A starter Android project (Kotlin, Jetpack Compose) called WalletApp. It is an UNTESTED skeleton: it has never been compiled, and its screens only roughly resemble the screenshots.
+3. A folder of icon files (Android vector drawables or images). `ICON_LIST.md` lists the file names and where each icon is used.
+
+Your job is to turn the starter into an Android app that matches the screenshots exactly, with the features and decisions below.
+
+## Golden rule: do not invent anything
+- Build ONLY what is in the screenshots and in the "Owner decisions" list below.
+- If something is missing, unclear or contradictory, STOP and ask me. Do not guess, do not add features, do not fill gaps with your own ideas.
+- If a screenshot is too small or blurry to read, tell me instead of guessing.
+- Do not claim anything works unless you built it and tested it. If you could not compile or run it, say so.
+
+## Phase 1: study (no code yet)
+Look at all 30 pages one by one and give me:
+1. One line per screen saying what it shows and does (use the file names).
+2. The exact design values: colours (hex), fonts, sizes, corner radii, spacing, card styles. The colours in `Theme.kt` are rough estimates; sample the real ones from the screenshots.
+3. A map of how the screens link together, with every uncertain link marked.
+4. What the starter project already has, and what differs from the screenshots (list the differences).
+5. Your questions for me (see "Open questions"). Ask them in small groups (maximum 5 per message).
+Wait for my "go ahead" before writing code.
+
+## Screens (grouped from file names)
+- Home: homepage-1balance, homepage-1-hidebalance, homepage2-scroll, homepage-3-scroll
+- Menu: menupreview, menupreview-2, menupreview-3, mrenu-preview-4
+- Send money flow: sendmoneypage, sendmoney-recommandation, sendmoneycoinform, fullsendmoney, sendmoney-laststeppasswordmpin, successfulsendmoney, sendmoneystatement
+- Receive and QR: qrshowown, scanqrfunctional, usershow,usingqr, receivemoney-2scroll, moneyreceivestatement
+- Load money: loadmoneypage, loadviacardpage, domesticcard, domesticcard-banklist, internationalcard
+- Statements: statementpage-sane, paymentstatement-1
+- Profile: profilepreview, profilepreview-balancetoggle
+- Help: helpandsupportpic
+
+## Owner decisions (these are final)
+1. **Activation and login:** the user enters their mobile number and a licence key. There is no MPIN or password at login. The admin controls the licence keys and whether the app works for each user (the admin can switch a user's access off).
+2. **Home page:** Send Money opens the Send Money page. Bank Transfer opens the same kind of page as Send Money, with a way to choose the bank and to enter an account number or phone number. The sections below the quick actions (Utility & Bill Payments, Travels & Ticketing, Insurance and the rest) are shown as drawn but do nothing when tapped. The top icons (search, bell, chatbot) are placeholders that do nothing.
+3. **Reward points (Fonepoints):** the chip beside the balance looks like the screenshot and its value is editable.
+4. **Menu:** the More button opens a menu with the options shown in the menu screenshots.
+5. **QR:** QR payment has priority in the app (see open question 1). The scan screen offers the QR options. After a scan, the app detects how many fields the QR contains and shows all of them: name, number, bank name or wallet name, and for a merchant the merchant name and merchant code. "My QR" shows the user's name and number and the QR contains that info (and other info), which a scan uses as the receiver details.
+6. **Profile:** tapping the profile icon opens the profile page. The user can edit name, photo, number and other details.
+7. **Load Money:** the amount is added with no verification, only for users who have a licence key. Domestic card (with the bank list) and international card, as in the screenshots. Any card details are accepted.
+8. **Statement and everything else** works the normal way, like the real app: sent and received statements, payment statement, transaction detail, success page.
+9. **Balance toggle:** the eye toggle works on every screen that shows the balance and stays consistent between screens.
+10. **Responsive:** fully responsive. Use dp and sp, and make layouts adapt from small phones (about 320dp wide) to large phones and tablets. Nothing may overflow or clip, and long names and large balances must still fit.
+11. **Placeholder name:** the app name is "eSewa" as a placeholder, kept in ONE place (`strings.xml`, `app_name`) so I can change it later. Any brand text copied from the screenshots (for example "eSewa Tariffs", "eSewa ID") must use that placeholder, not a hard-coded brand.
+12. **Local data first:** all data is stored on the phone now. I will build my own backend later, so every data call goes through the `WalletRepository` interface (the starter has `LocalWalletRepository`). Do NOT build a backend. Keep screens free of data logic.
+13. **Icons:** I will supply the icon files with the names in `ICON_LIST.md`. Use them through `AppIcon(R.drawable.ic_xxx)`. Do not copy files from eSewa's real app or from any decompiled APK. If you need an icon that is not on the list, ask me; do not draw one yourself.
+
+## Open questions (ask me; do NOT decide these yourself)
+1. "QR payment should have priority": does this mean the big round QR button in the bottom bar, QR shown first in Send Money, or something else?
+2. "Only for the first user": what does this mean for activation? Is the first user the admin? How are licence keys given to the other users?
+3. The send flow screenshot has an MPIN confirmation sheet, but login has no MPIN. Keep a confirm step, replace it, or remove it? (The starter has a plain Confirm button.)
+4. Does the licence key also decide who can load money? (The starter lets the admin set "can load" per key and per user.)
+5. Who edits the reward points, and where? (The starter lets the user tap the chip.)
+6. Remittance on the home page: what should it do?
+7. What should each Menu item do when tapped? (The starter does nothing, except Logout and Admin panel.) Where should the Admin panel entry live? (The starter puts it in the Menu, for admins only.)
+8. Which "other details" can be edited in the profile? (The starter has email and address.)
+9. Load Money page: should Internet Banking, Cash Points and "Link another account" exist, and what should they do?
+10. Send Money: keep the Mobile Number / Email Address tabs, the escrow ("Secure Your Fund Transfer") toggle, "Split payment with friends?" and "Raise issue"? What does each do?
+11. Send Money purposes: some labels are cut off in the screenshot. What is the exact list?
+12. Statement: should search, filter, and share/export (Excel/PDF) work, or just be shown?
+13. QR scanner: the screenshot has a custom camera screen (zoom 1X/2/3, flash, add QR from gallery, My QR / Favorite QR tabs). The starter uses Google's built-in scanner. Build the custom screen? Should Favorite QR work?
+14. What exactly goes inside the QR code besides name and number? Should the app also read QR codes from other banks or wallets, or only its own?
+15. Merchants: can a user become a merchant (merchant name and code)? Where is that set up, and by whom?
+16. Home page banners and sections that are only in the scrolled screenshots (Agent Services, Featured Services, Merchant Spotlight, Financial Payments, Loan & Investment, hotel and flight ads): show them display-only, or leave them out?
+17. Language: English, Nepali or both?
+18. Tech choices: keep Kotlin + Jetpack Compose and minSdk 29?
+
+## Technical rules
+- Keep the project structure: one screen per composable, shared theme in `Theme.kt`, shared components in `Components.kt`, data in `Repository.kt`.
+- The QR content format is JSON (see `parseQr` in `Utils.kt`); the scan result screen lists every key it finds, so extra fields show up automatically.
+- Open the project in Android Studio (Hedgehog or newer) and build it. Fix any compile errors in the starter first, and tell me what you changed.
+- Money is `Double` in the starter. Tell me if you want to change that to integer paisa for exactness; ask before changing it.
+
+## Finishing
+Before you say you are done, compare each of the 30 screenshots with your result and list every difference you could not match, and why. Do not hide gaps.
+
+Start with Phase 1 now.
+
+
+--- WalletApp/ICON_LIST.md ---
+
+# Icon checklist
+
+Put each icon in `app/src/main/res/drawable/` as an Android vector drawable (`.xml`) or PNG/WebP, using EXACTLY the file name below. The starter project already contains a grey square placeholder for each name, so replacing a file with your own is all that is needed. Icons are drawn with their own colours (no tint is applied).
+
+Total: 117 icons. Some are optional, depending on your answers to the open questions (marked "only if you keep it").
+
+
+## Common
+
+| File name | Where it is used |
+|---|---|
+| `ic_logo` | App logo: activation screen, app icon, QR centre |
+| `ic_back` | Back arrow, top-left of every inner screen |
+| `ic_close` | Round X button (scan screen, top-right) |
+| `ic_search` | Home header, Statement search bar, Load Via Card search |
+| `ic_bell` | Home header notifications (placeholder) |
+| `ic_chatbot` | Home header chatbot (placeholder) |
+| `ic_info` | Info (i) in the Send Money and Domestic Card top bar |
+| `ic_chevron_right` | Menu rows, points chip, split-payment row |
+| `ic_chevron_down` | Dropdown fields (Bank, Purpose) |
+| `ic_check_circle` | Big green tick on Payment Successful; small tick next to receiver name |
+| `ic_eye_open` | Balance visible (toggle) |
+| `ic_eye_hidden` | Balance hidden (toggle) |
+| `ic_history` | Clock icon on the balance card of Send and Load pages |
+| `ic_wallet` | Wallet icon on every balance card |
+| `ic_reward` | Reward / Fonepoints medal icon |
+| `ic_clear_circle` | Round X inside the amount field |
+| `ic_contacts` | Contact-book icon inside the mobile number field |
+| `ic_plus` | Plus in "Link another account" (Load Money) |
+
+## Bottom Bar
+
+| File name | Where it is used |
+|---|---|
+| `ic_nav_home` | Bottom bar: Home |
+| `ic_nav_statement` | Bottom bar: Statement |
+| `ic_nav_qr` | Bottom bar: raised round QR / Scan & Pay button |
+| `ic_nav_support` | Bottom bar: Support |
+| `ic_nav_more` | Bottom bar: More |
+
+## Quick Actions
+
+| File name | Where it is used |
+|---|---|
+| `ic_load_money` | Home quick action: Load Money |
+| `ic_send_money` | Home quick action: Send Money |
+| `ic_bank_transfer` | Home quick action: Bank Transfer |
+| `ic_remittance` | Home quick action: Remittance |
+
+## Utility & Bill
+
+| File name | Where it is used |
+|---|---|
+| `ic_topup_data` | Topup & Data |
+| `ic_electricity` | Electricity |
+| `ic_khanepani` | Khanepani |
+| `ic_internet` | Internet |
+| `ic_govt_payment` | Govt. Payment |
+| `ic_data_voice_pack` | Data/Voice Pack |
+| `ic_education_fee` | Education Fee |
+| `ic_more_circle` | Round green "more" arrow at the end of a section |
+
+## Travel
+
+| File name | Where it is used |
+|---|---|
+| `ic_airlines` | Airlines |
+| `ic_intl_airlines` | Intl Airlines |
+| `ic_hotels` | Hotels |
+| `ic_bus_ticket` | Bus Ticket |
+| `ic_movies` | Movies |
+| `ic_ntag_topup` | N-Tag Topup |
+| `ic_events` | Events |
+
+## Insurance
+
+| File name | Where it is used |
+|---|---|
+| `ic_insurance_life` | Super Term Life |
+| `ic_insurance_health` | Sahara Health |
+| `ic_insurance_business` | Business Care |
+
+## Home (Scroll)
+
+| File name | Where it is used |
+|---|---|
+| `ic_mero_share` | Mero Share & DEMAT |
+| `ic_atm_withdraw` | ATM Withdraw |
+| `ic_credit_card` | Credit Card |
+| `ic_easyloan` | easyloan |
+| `ic_emi` | EMI |
+| `ic_nepse_tools` | NEPSE Tools |
+| `ic_investment` | Investment |
+| `ic_create_customer` | Agent Services: Create Customer |
+| `ic_sim_order` | Agent Services: SIM Order |
+| `ic_become_merchant` | Agent Services: Become a Merchant |
+| `ic_business_qr_request` | Featured: Business QR Request |
+| `ic_speaker_request` | Featured: Speaker Request |
+| `ic_ntag_request` | Featured: N-Tag Request |
+| `ic_lm_entrance` | Featured: L.M. Entrance |
+
+## Load Money
+
+| File name | Where it is used |
+|---|---|
+| `ic_internet_banking` | Load option: Internet Banking |
+| `ic_load_via_card` | Load option: Load Via Card |
+| `ic_cash_points` | Load option: Cash Points |
+| `ic_card_domestic` | Domestic Card row |
+| `ic_card_international` | International Card row |
+| `ic_visa` | "We accept" logo strip: VISA (third-party logo, you supply it) |
+| `ic_mastercard` | "We accept" logo strip: Mastercard (you supply it) |
+| `ic_unionpay` | "We accept" logo strip: UnionPay (you supply it) |
+
+## Send Money
+
+| File name | Where it is used |
+|---|---|
+| `ic_mobile_tab` | Mobile Number tab icon |
+| `ic_email_tab` | Email Address tab icon (only if you keep that tab) |
+| `ic_notice` | Notice / warning card icon |
+| `ic_split_payment` | "Split payment with friends?" row |
+| `ic_escrow` | Secure fund transfer / escrow (only if you keep it) |
+| `ic_backspace` | Number keypad backspace key |
+
+## Statement
+
+| File name | Where it is used |
+|---|---|
+| `ic_filter` | Statement filter button |
+| `ic_share` | Share icon (statement top bar, QR share) |
+| `ic_export_excel` | Export to Excel icon |
+| `ic_export_pdf` | Export to PDF icon (statement detail top bar) |
+| `ic_debit_arrow` | Red up-triangle for money out |
+| `ic_credit_arrow` | Green down-triangle for money in |
+| `ic_txn_paid` | Round green logo beside a payment row |
+| `ic_txn_transfer` | Transfer icon beside a fund-transfer row |
+
+## Qr
+
+| File name | Where it is used |
+|---|---|
+| `ic_flash_off` | Scanner flash off |
+| `ic_flash_on` | Scanner flash on |
+| `ic_gallery` | "Add QR code from gallery" button |
+| `ic_download` | Download QR |
+
+## Profile
+
+| File name | Where it is used |
+|---|---|
+| `ic_edit_pencil` | Pencil on the profile photo |
+| `ic_verified` | Verified badge |
+| `ic_point` | Profile-assigned point badge |
+| `ic_my_information` | My Information |
+| `ic_devices` | Devices & Credentials |
+| `ic_bank_accounts` | Bank Accounts |
+| `ic_transaction_limits` | Transaction Limits |
+| `ic_offers` | Offers & Promocodes |
+| `ic_nid` | NID Verification |
+| `ic_business_accounts` | Business Accounts |
+| `ic_my_payments` | My Payments |
+| `ic_rewards` | Rewards |
+
+## Menu
+
+| File name | Where it is used |
+|---|---|
+| `ic_appearance` | Appearance |
+| `ic_language` | Language |
+| `ic_notifications` | Notifications |
+| `ic_schedule_payment` | Schedule Payment |
+| `ic_request_money` | Request Money |
+| `ic_offline_payment` | Offline Payment |
+| `ic_change_mpin` | Change MPIN (only if you keep it) |
+| `ic_biometric` | Use Biometric |
+| `ic_customer_support` | Customer Support |
+| `ic_help_faq` | Help & FAQs |
+| `ic_tariffs` | Tariffs |
+| `ic_cashpoint` | Cashpoint map |
+| `ic_contact_us` | Contact Us |
+| `ic_about_us` | About Us |
+| `ic_update` | Check for update |
+| `ic_logout` | Logout |
+
+## Help
+
+| File name | Where it is used |
+|---|---|
+| `ic_raise_issue` | Hand-tap icon in "Report issues with a tap!" |
+| `ic_faq_bubble` | Round chat icon beside each FAQ |
+| `ic_get_support` | Get Support button icon |
+
+## Admin (New)
+
+| File name | Where it is used |
+|---|---|
+| `ic_admin` | Admin panel row (not in the real app, you design it) |
+
+## Not icons, but needed
+
+- App logo images in `res/drawable/ic_logo.xml` (and launcher icons when you are ready).
+- Photos or banners shown on the home page (hotel booking, flight ads) are images, not icons. Only add them if you decide to keep banners.
+
+
+--- WalletApp/README.md ---
+
+# WalletApp starter (untested)
+
+Kotlin + Jetpack Compose, minSdk 29. Open this folder in Android Studio and let Gradle sync.
+
+- App name placeholder: `app/src/main/res/values/strings.xml` (`app_name`)
+- First admin activates with licence key `ADMIN-0001` (change `BOOTSTRAP_ADMIN_KEY` in `Models.kt`)
+- Data layer: `Repository.kt` (swap `LocalWalletRepository` for your own API class later)
+- Icons: `app/src/main/res/drawable/` has grey placeholders; replace each with your file of the same name (see `ICON_LIST.md`)
+
+This skeleton has never been compiled. Expect a few compile errors to fix on first build.
+
+
+--- WalletApp/icons.txt ---
+
+COMMON|ic_logo|App logo: activation screen, app icon, QR centre
+COMMON|ic_back|Back arrow, top-left of every inner screen
+COMMON|ic_close|Round X button (scan screen, top-right)
+COMMON|ic_search|Home header, Statement search bar, Load Via Card search
+COMMON|ic_bell|Home header notifications (placeholder)
+COMMON|ic_chatbot|Home header chatbot (placeholder)
+COMMON|ic_info|Info (i) in the Send Money and Domestic Card top bar
+COMMON|ic_chevron_right|Menu rows, points chip, split-payment row
+COMMON|ic_chevron_down|Dropdown fields (Bank, Purpose)
+COMMON|ic_check_circle|Big green tick on Payment Successful; small tick next to receiver name
+COMMON|ic_eye_open|Balance visible (toggle)
+COMMON|ic_eye_hidden|Balance hidden (toggle)
+COMMON|ic_history|Clock icon on the balance card of Send and Load pages
+COMMON|ic_wallet|Wallet icon on every balance card
+COMMON|ic_reward|Reward / Fonepoints medal icon
+COMMON|ic_clear_circle|Round X inside the amount field
+COMMON|ic_contacts|Contact-book icon inside the mobile number field
+COMMON|ic_plus|Plus in "Link another account" (Load Money)
+BOTTOM BAR|ic_nav_home|Bottom bar: Home
+BOTTOM BAR|ic_nav_statement|Bottom bar: Statement
+BOTTOM BAR|ic_nav_qr|Bottom bar: raised round QR / Scan & Pay button
+BOTTOM BAR|ic_nav_support|Bottom bar: Support
+BOTTOM BAR|ic_nav_more|Bottom bar: More
+QUICK ACTIONS|ic_load_money|Home quick action: Load Money
+QUICK ACTIONS|ic_send_money|Home quick action: Send Money
+QUICK ACTIONS|ic_bank_transfer|Home quick action: Bank Transfer
+QUICK ACTIONS|ic_remittance|Home quick action: Remittance
+UTILITY & BILL|ic_topup_data|Topup & Data
+UTILITY & BILL|ic_electricity|Electricity
+UTILITY & BILL|ic_khanepani|Khanepani
+UTILITY & BILL|ic_internet|Internet
+UTILITY & BILL|ic_govt_payment|Govt. Payment
+UTILITY & BILL|ic_data_voice_pack|Data/Voice Pack
+UTILITY & BILL|ic_education_fee|Education Fee
+UTILITY & BILL|ic_more_circle|Round green "more" arrow at the end of a section
+TRAVEL|ic_airlines|Airlines
+TRAVEL|ic_intl_airlines|Intl Airlines
+TRAVEL|ic_hotels|Hotels
+TRAVEL|ic_bus_ticket|Bus Ticket
+TRAVEL|ic_movies|Movies
+TRAVEL|ic_ntag_topup|N-Tag Topup
+TRAVEL|ic_events|Events
+INSURANCE|ic_insurance_life|Super Term Life
+INSURANCE|ic_insurance_health|Sahara Health
+INSURANCE|ic_insurance_business|Business Care
+HOME (SCROLL)|ic_mero_share|Mero Share & DEMAT
+HOME (SCROLL)|ic_atm_withdraw|ATM Withdraw
+HOME (SCROLL)|ic_credit_card|Credit Card
+HOME (SCROLL)|ic_easyloan|easyloan
+HOME (SCROLL)|ic_emi|EMI
+HOME (SCROLL)|ic_nepse_tools|NEPSE Tools
+HOME (SCROLL)|ic_investment|Investment
+HOME (SCROLL)|ic_create_customer|Agent Services: Create Customer
+HOME (SCROLL)|ic_sim_order|Agent Services: SIM Order
+HOME (SCROLL)|ic_become_merchant|Agent Services: Become a Merchant
+HOME (SCROLL)|ic_business_qr_request|Featured: Business QR Request
+HOME (SCROLL)|ic_speaker_request|Featured: Speaker Request
+HOME (SCROLL)|ic_ntag_request|Featured: N-Tag Request
+HOME (SCROLL)|ic_lm_entrance|Featured: L.M. Entrance
+LOAD MONEY|ic_internet_banking|Load option: Internet Banking
+LOAD MONEY|ic_load_via_card|Load option: Load Via Card
+LOAD MONEY|ic_cash_points|Load option: Cash Points
+LOAD MONEY|ic_card_domestic|Domestic Card row
+LOAD MONEY|ic_card_international|International Card row
+LOAD MONEY|ic_visa|"We accept" logo strip: VISA (third-party logo, you supply it)
+LOAD MONEY|ic_mastercard|"We accept" logo strip: Mastercard (you supply it)
+LOAD MONEY|ic_unionpay|"We accept" logo strip: UnionPay (you supply it)
+SEND MONEY|ic_mobile_tab|Mobile Number tab icon
+SEND MONEY|ic_email_tab|Email Address tab icon (only if you keep that tab)
+SEND MONEY|ic_notice|Notice / warning card icon
+SEND MONEY|ic_split_payment|"Split payment with friends?" row
+SEND MONEY|ic_escrow|Secure fund transfer / escrow (only if you keep it)
+SEND MONEY|ic_backspace|Number keypad backspace key
+STATEMENT|ic_filter|Statement filter button
+STATEMENT|ic_share|Share icon (statement top bar, QR share)
+STATEMENT|ic_export_excel|Export to Excel icon
+STATEMENT|ic_export_pdf|Export to PDF icon (statement detail top bar)
+STATEMENT|ic_debit_arrow|Red up-triangle for money out
+STATEMENT|ic_credit_arrow|Green down-triangle for money in
+STATEMENT|ic_txn_paid|Round green logo beside a payment row
+STATEMENT|ic_txn_transfer|Transfer icon beside a fund-transfer row
+QR|ic_flash_off|Scanner flash off
+QR|ic_flash_on|Scanner flash on
+QR|ic_gallery|"Add QR code from gallery" button
+QR|ic_download|Download QR
+PROFILE|ic_edit_pencil|Pencil on the profile photo
+PROFILE|ic_verified|Verified badge
+PROFILE|ic_point|Profile-assigned point badge
+PROFILE|ic_my_information|My Information
+PROFILE|ic_devices|Devices & Credentials
+PROFILE|ic_bank_accounts|Bank Accounts
+PROFILE|ic_transaction_limits|Transaction Limits
+PROFILE|ic_offers|Offers & Promocodes
+PROFILE|ic_nid|NID Verification
+PROFILE|ic_business_accounts|Business Accounts
+PROFILE|ic_my_payments|My Payments
+PROFILE|ic_rewards|Rewards
+MENU|ic_appearance|Appearance
+MENU|ic_language|Language
+MENU|ic_notifications|Notifications
+MENU|ic_schedule_payment|Schedule Payment
+MENU|ic_request_money|Request Money
+MENU|ic_offline_payment|Offline Payment
+MENU|ic_change_mpin|Change MPIN (only if you keep it)
+MENU|ic_biometric|Use Biometric
+MENU|ic_customer_support|Customer Support
+MENU|ic_help_faq|Help & FAQs
+MENU|ic_tariffs|Tariffs
+MENU|ic_cashpoint|Cashpoint map
+MENU|ic_contact_us|Contact Us
+MENU|ic_about_us|About Us
+MENU|ic_update|Check for update
+MENU|ic_logout|Logout
+HELP|ic_raise_issue|Hand-tap icon in "Report issues with a tap!"
+HELP|ic_faq_bubble|Round chat icon beside each FAQ
+HELP|ic_get_support|Get Support button icon
+ADMIN (NEW)|ic_admin|Admin panel row (not in the real app, you design it)
+
+
+--- WalletApp/app/src/main/AndroidManifest.xml ---
+
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_logo"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Wallet">
+        <activity android:name=".MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/WalletViewModel.kt ---
+
+package com.placeholder.wallet
+
+import android.app.Application
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.lifecycle.AndroidViewModel
+
+class WalletViewModel(app: Application) : AndroidViewModel(app) {
+    // To use your own backend later, replace LocalWalletRepository with your API-backed class.
+    private val repo: WalletRepository = LocalWalletRepository(app)
+
+    var db by mutableStateOf(repo.snapshot())
+        private set
+
+    val me: User? get() = db.users.firstOrNull { it.phone == db.session }
+
+    /** Run any repository call, then refresh the screen state. */
+    fun <T> act(block: WalletRepository.() -> T): T {
+        val result = repo.block()
+        db = repo.snapshot()
+        return result
+    }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/Repository.kt ---
+
+package com.placeholder.wallet
+
+import android.content.Context
+import kotlinx.serialization.json.Json
+
+/**
+ * All data goes through this interface. The local version below stores everything on the phone.
+ * When your own backend is ready, write another class that implements WalletRepository with
+ * API calls and swap it in WalletViewModel. The screens do not need to change.
+ */
+interface WalletRepository {
+    fun snapshot(): Db
+    fun activate(phone: String, key: String): Result<Unit>
+    fun logout()
+    fun setHideBalance(hide: Boolean)
+    fun updateProfile(phone: String, name: String, newPhone: String, email: String, address: String, photoPath: String?): Result<Unit>
+    fun setPoints(phone: String, points: Int)
+    fun loadMoney(phone: String, amount: Double, via: String): Result<Txn>
+    fun transfer(from: String, target: Target, amount: Double, purpose: String, remarks: String): Result<Txn>
+    // admin
+    fun createKey(canLoad: Boolean): LicenceKey
+    fun revokeKey(key: String)
+    fun setUserEnabled(phone: String, enabled: Boolean)
+    fun setUserCanLoad(phone: String, canLoad: Boolean)
+}
+
+class LocalWalletRepository(context: Context) : WalletRepository {
+    private val prefs = context.getSharedPreferences("wallet_db", Context.MODE_PRIVATE)
+    private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
+    private var db: Db = prefs.getString("db", null)
+        ?.let { runCatching { json.decodeFromString(Db.serializer(), it) }.getOrNull() } ?: Db()
+
+    private fun save() { prefs.edit().putString("db", json.encodeToString(Db.serializer(), db)).apply() }
+    private fun <T> fail(message: String): Result<T> = Result.failure(Exception(message))
+    private fun newId() = "T" + System.currentTimeMillis().toString(36).uppercase() + (10..99).random()
+    private fun user(phone: String) = db.users.firstOrNull { it.phone == phone }
+    private fun putUser(u: User) { db = db.copy(users = db.users.map { if (it.phone == u.phone) u else it }) }
+
+    override fun snapshot(): Db = db
+
+    override fun activate(phone: String, key: String): Result<Unit> {
+        val p = phone.trim()
+        val k = key.trim()
+        if (!Regex("\\d{6,15}").matches(p)) return fail("Enter a valid mobile number")
+        val lk = db.keys.firstOrNull { it.key == k } ?: return fail("Invalid licence key")
+        if (!lk.active) return fail("This licence key has been revoked")
+        val existing = user(p)
+        if (existing != null) {
+            if (existing.keyUsed != k) return fail("Licence key does not match this number")
+            if (!existing.enabled) return fail("This account has been disabled by the admin")
+            db = db.copy(session = p); save()
+            return Result.success(Unit)
+        }
+        if (lk.usedBy != null) return fail("This licence key is already used")
+        val u = User(phone = p, name = "User " + p.takeLast(4), isAdmin = lk.isAdmin, canLoad = lk.canLoad, keyUsed = k)
+        db = db.copy(
+            users = db.users + u,
+            keys = db.keys.map { if (it.key == k) it.copy(usedBy = p) else it },
+            session = p,
+        )
+        save()
+        return Result.success(Unit)
+    }
+
+    override fun logout() { db = db.copy(session = null); save() }
+    override fun setHideBalance(hide: Boolean) { db = db.copy(hideBalance = hide); save() }
+
+    override fun updateProfile(phone: String, name: String, newPhone: String, email: String, address: String, photoPath: String?): Result<Unit> {
+        val u = user(phone) ?: return fail("User not found")
+        val np = newPhone.trim()
+        if (name.isBlank()) return fail("Name can't be empty")
+        if (!Regex("\\d{6,15}").matches(np)) return fail("Enter a valid mobile number")
+        if (np != phone && user(np) != null) return fail("That number is already registered")
+        val nu = u.copy(phone = np, name = name.trim(), email = email.trim(), address = address.trim(), photoPath = photoPath ?: u.photoPath)
+        db = db.copy(
+            users = db.users.map { if (it.phone == phone) nu else it },
+            keys = db.keys.map { if (it.usedBy == phone) it.copy(usedBy = np) else it },
+            txns = db.txns.map { t ->
+                t.copy(
+                    fromPhone = if (t.fromPhone == phone) np else t.fromPhone,
+                    toRef = if (t.kind == Kind.WALLET && t.toRef == phone) np else t.toRef,
+                )
+            },
+            session = if (db.session == phone) np else db.session,
+        )
+        save()
+        return Result.success(Unit)
+    }
+
+    override fun setPoints(phone: String, points: Int) {
+        user(phone)?.let { putUser(it.copy(points = points.coerceAtLeast(0))); save() }
+    }
+
+    override fun loadMoney(phone: String, amount: Double, via: String): Result<Txn> {
+        val u = user(phone) ?: return fail("User not found")
+        if (!u.canLoad) return fail("Your account is not licensed to load money")
+        if (amount <= 0) return fail("Enter an amount")
+        val after = u.balance + amount
+        val t = Txn(
+            id = newId(), kind = Kind.LOAD, fromPhone = phone, fromName = u.name, toName = u.name,
+            toRef = phone, amount = amount, via = via, ts = System.currentTimeMillis(),
+            fromAfter = after, toAfter = after,
+        )
+        putUser(u.copy(balance = after))
+        db = db.copy(txns = db.txns + t); save()
+        return Result.success(t)
+    }
+
+    override fun transfer(from: String, target: Target, amount: Double, purpose: String, remarks: String): Result<Txn> {
+        val u = user(from) ?: return fail("User not found")
+        if (amount <= 0) return fail("Enter an amount")
+        if (amount > u.balance) return fail("Insufficient balance")
+        val rcv: User? = if (target.kind == Kind.WALLET) {
+            if (target.ref == from) return fail("You can't send money to yourself")
+            user(target.ref) ?: return fail("No account found for that number")
+        } else null
+        val t = Txn(
+            id = newId(), kind = target.kind, fromPhone = from, fromName = u.name,
+            toName = rcv?.name ?: target.name, toRef = target.ref, bank = target.bank,
+            amount = amount, purpose = purpose, remarks = remarks, ts = System.currentTimeMillis(),
+            fromAfter = u.balance - amount, toAfter = (rcv?.balance ?: 0.0) + amount,
+        )
+        putUser(u.copy(balance = u.balance - amount))
+        if (rcv != null) putUser(rcv.copy(balance = rcv.balance + amount))
+        db = db.copy(txns = db.txns + t); save()
+        return Result.success(t)
+    }
+
+    override fun createKey(canLoad: Boolean): LicenceKey {
+        val chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
+        val k = LicenceKey("KEY-" + (1..6).map { chars.random() }.joinToString(""), canLoad)
+        db = db.copy(keys = db.keys + k); save()
+        return k
+    }
+
+    override fun revokeKey(key: String) {
+        db = db.copy(keys = db.keys.map { if (it.key == key) it.copy(active = false) else it }); save()
+    }
+
+    override fun setUserEnabled(phone: String, enabled: Boolean) {
+        user(phone)?.let { putUser(it.copy(enabled = enabled)); save() }
+    }
+
+    override fun setUserCanLoad(phone: String, canLoad: Boolean) {
+        user(phone)?.let { putUser(it.copy(canLoad = canLoad)); save() }
+    }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/SendScreens.kt ---
+
+package com.placeholder.wallet
+
+import android.content.Intent
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+@Composable
+fun SendScreen(vm: WalletViewModel, me: User, bank: Boolean, nav: Nav) {
+    var phone by remember { mutableStateOf("") }
+    var bankName by remember { mutableStateOf("") }
+    var account by remember { mutableStateOf("") }
+    var holder by remember { mutableStateOf("") }
+    var err by remember { mutableStateOf("") }
+    var pick by remember { mutableStateOf(false) }
+    val recent = vm.db.txns.filter { it.fromPhone == me.phone && it.kind == Kind.WALLET }
+        .reversed().distinctBy { it.toRef }.take(5)
+
+    Box(Modifier.fillMaxSize()) {
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+            TopBar(if (bank) "Bank Transfer" else "Send Money", { nav.pop() }) { AppIcon(R.drawable.ic_info, Modifier.padding(12.dp)) }
+            Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                BalanceCard(vm, me)
+                if (!bank && recent.isNotEmpty()) {
+                    Panel {
+                        Text("Recent Fund Transfers", color = Pal.Ink, fontWeight = FontWeight.Medium)
+                        Row(Modifier.horizontalScroll(rememberScrollState()).padding(top = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            recent.forEach { t ->
+                                Column(
+                                    Modifier.clip(RoundedCornerShape(10.dp)).background(Pal.Card2)
+                                        .clickable { nav.push(Route.SendDetails(Target(Kind.WALLET, t.toName, t.toRef))) }.padding(10.dp),
+                                ) {
+                                    Text(t.toName, color = Pal.Ink, fontSize = 13.sp, fontWeight = FontWeight.Medium)
+                                    Text(money(t.amount), color = Pal.Muted, fontSize = 11.sp)
+                                }
+                            }
+                        }
+                    }
+                }
+                Panel {
+                    if (bank) {
+                        PickerField("Bank", bankName.ifEmpty { "Select bank" }) { pick = true }
+                        Spacer(Modifier.height(12.dp))
+                        Field("Account number / phone number", account, { account = it }, keyboard = KeyboardType.Number)
+                        Spacer(Modifier.height(12.dp))
+                        Field("Account holder name", holder, { holder = it })
+                    } else {
+                        Text("Mobile Number", color = Pal.Green, fontWeight = FontWeight.Medium)
+                        Spacer(Modifier.height(8.dp))
+                        Field("Receiver's mobile number", phone, { phone = it.filter(Char::isDigit) }, keyboard = KeyboardType.Phone)
+                    }
+                    if (err.isNotEmpty()) Text(err, color = Pal.Red, modifier = Modifier.padding(top = 8.dp))
+                    Spacer(Modifier.height(14.dp))
+                    GreenButton("Proceed") {
+                        if (bank) {
+                            if (bankName.isEmpty() || account.isBlank() || holder.isBlank()) { err = "Fill in the bank, account and name"; return@GreenButton }
+                            nav.push(Route.SendDetails(Target(Kind.BANK, holder.trim(), account.trim(), bankName)))
+                        } else {
+                            val u = vm.db.users.firstOrNull { it.phone == phone.trim() }
+                            when {
+                                u == null -> err = "No account found for this number"
+                                u.phone == me.phone -> err = "You can't send money to yourself"
+                                else -> nav.push(Route.SendDetails(Target(Kind.WALLET, u.name, u.phone)))
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        if (pick) BankPicker(onPick = { bankName = it; pick = false }, onClose = { pick = false })
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun SendDetailsScreen(vm: WalletViewModel, me: User, target: Target, nav: Nav) {
+    var amount by remember { mutableStateOf("") }
+    var purpose by remember { mutableStateOf(PURPOSES[0]) }
+    var remarks by remember { mutableStateOf("") }
+    var err by remember { mutableStateOf("") }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        TopBar("Send Money", { nav.pop() })
+        Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            BalanceCard(vm, me)
+            Panel {
+                Text(
+                    when (target.kind) { Kind.MERCHANT -> "Pay to merchant"; Kind.BANK -> "Send fund to bank"; else -> "Send fund to" },
+                    color = Pal.Muted, fontSize = 12.sp,
+                )
+                Text(target.name.ifBlank { "-" }, color = Pal.Ink, fontWeight = FontWeight.Bold)
+                Text(listOf(target.bank, target.ref).filter { it.isNotBlank() }.joinToString(" • "), color = Pal.Muted)
+            }
+            Panel {
+                Field("Amount (NPR)", amount, { amount = it.filter { c -> c.isDigit() || c == '.' } }, keyboard = KeyboardType.Decimal)
+                Spacer(Modifier.height(12.dp))
+                Text("Purpose", color = Pal.Ink, fontWeight = FontWeight.Medium)
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(vertical = 8.dp)) {
+                    PURPOSES.forEach { p ->
+                        val on = p == purpose
+                        Text(
+                            p, color = if (on) Pal.Green else Pal.Ink, fontSize = 13.sp,
+                            modifier = Modifier.clip(RoundedCornerShape(8.dp))
+                                .border(1.dp, if (on) Pal.Green else Pal.Line, RoundedCornerShape(8.dp))
+                                .clickable { purpose = p }.padding(horizontal = 12.dp, vertical = 8.dp),
+                        )
+                    }
+                }
+                Field("Remarks", remarks, { remarks = it })
+                if (err.isNotEmpty()) Text(err, color = Pal.Red, modifier = Modifier.padding(top = 8.dp))
+                Spacer(Modifier.height(14.dp))
+                GreenButton("Continue") {
+                    val a = amount.toDoubleOrNull() ?: 0.0
+                    when {
+                        a <= 0 -> err = "Enter an amount"
+                        a > me.balance -> err = "Insufficient balance"
+                        else -> nav.push(Route.Confirm(target, a, purpose, remarks.trim()))
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** No MPIN step yet: the owner said login has no MPIN, and has not decided about the payment step. */
+@Composable
+fun ConfirmScreen(vm: WalletViewModel, me: User, r: Route.Confirm, nav: Nav) {
+    var err by remember { mutableStateOf("") }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        TopBar("Send Money", { nav.pop() })
+        Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Panel {
+                Text("You are paying", color = Pal.Muted, modifier = Modifier.align(Alignment.CenterHorizontally))
+                Text(money(r.amount), color = Pal.Green, fontSize = 28.sp, fontWeight = FontWeight.Bold, modifier = Modifier.align(Alignment.CenterHorizontally))
+            }
+            Panel {
+                Text("Payment Details", color = Pal.Ink, fontWeight = FontWeight.Medium)
+                Kv("Receiver Name", r.target.name)
+                Kv(if (r.target.kind == Kind.WALLET) "Mobile Number" else "Account / Code", r.target.ref)
+                if (r.target.bank.isNotBlank()) Kv("Bank", r.target.bank)
+                Kv("Purpose", r.purpose)
+                Kv("Remarks", r.remarks)
+            }
+            Panel {
+                Row { Text("Total Paying Amount", color = Pal.Muted, modifier = Modifier.weight(1f)); Text(num(r.amount), color = Pal.Ink, fontWeight = FontWeight.Bold) }
+            }
+            if (err.isNotEmpty()) Text(err, color = Pal.Red)
+            GreenButton("Confirm") {
+                vm.act { transfer(me.phone, r.target, r.amount, r.purpose, r.remarks) }
+                    .onSuccess { nav.replaceTop(Route.Success(it)) }
+                    .onFailure { err = it.message ?: "Failed" }
+            }
+        }
+    }
+}
+
+@Composable
+fun SuccessScreen(t: Txn, nav: Nav) {
+    val load = t.kind == Kind.LOAD
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        Spacer(Modifier.height(32.dp))
+        AppIcon(R.drawable.ic_check_circle, size = 72.dp)
+        Text(if (load) "Money Loaded!" else "Payment Successful!", color = Pal.Ink, fontSize = 18.sp, fontWeight = FontWeight.Medium, modifier = Modifier.padding(top = 12.dp))
+        Text("NPR ${num(t.amount)}", color = Pal.Green, fontSize = 28.sp, fontWeight = FontWeight.Bold)
+        Text(if (load) "Loaded via ${t.via}" else "Fund Transferred to ${t.toName}", color = Pal.Muted)
+        Text(SimpleDateFormat("d MMM, yyyy hh:mm a", Locale.US).format(Date(t.ts)), color = Pal.Muted, fontSize = 12.sp)
+        Spacer(Modifier.height(20.dp))
+        Panel { Kv("Transaction Code", t.id) }
+        Spacer(Modifier.height(12.dp))
+        GhostButton("View Details") { nav.push(Route.TxnDetail(t.id)) }
+        Spacer(Modifier.height(12.dp))
+        GreenButton("Done") { nav.toHome() }
+    }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/MainActivity.kt ---
+
+package com.placeholder.wallet
+
+import android.os.Bundle
+import android.widget.Toast
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.lifecycle.viewmodel.compose.viewModel
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent { WalletTheme { AppRoot() } }
+    }
+}
+
+@Composable
+fun AppRoot() {
+    val vm: WalletViewModel = viewModel()
+    val me = vm.me
+    Box(Modifier.fillMaxSize().background(Pal.Bg).systemBarsPadding()) {
+        when {
+            me == null -> ActivationScreen(vm)
+            !me.enabled -> BlockedScreen(vm)
+            else -> MainHost(vm, me)
+        }
+    }
+}
+
+@Composable
+fun MainHost(vm: WalletViewModel, me: User) {
+    val nav = remember { Nav() }
+    val ctx = LocalContext.current
+    val route = nav.current
+    BackHandler(enabled = nav.stack.size > 1) { nav.pop() }
+    val scan = {
+        startScan(ctx, onRaw = { nav.push(Route.ScanResult(it)) },
+            onError = { Toast.makeText(ctx, it, Toast.LENGTH_SHORT).show() })
+    }
+    Column(Modifier.fillMaxSize()) {
+        Box(Modifier.weight(1f)) {
+            when (route) {
+                is Route.Home -> HomeScreen(vm, me, nav)
+                is Route.Statement -> StatementScreen(vm, me, nav)
+                is Route.Help -> HelpScreen(nav)
+                is Route.Menu -> MenuScreen(vm, me, nav)
+                is Route.Profile -> ProfileScreen(vm, me, nav)
+                is Route.EditProfile -> EditProfileScreen(vm, me, nav)
+                is Route.Admin -> AdminScreen(vm, nav)
+                is Route.LoadMoney -> LoadMoneyScreen(vm, me, nav)
+                is Route.LoadVia -> LoadViaScreen(nav)
+                is Route.LoadCard -> LoadCardScreen(vm, me, route.intl, nav)
+                is Route.Send -> SendScreen(vm, me, route.bank, nav)
+                is Route.SendDetails -> SendDetailsScreen(vm, me, route.target, nav)
+                is Route.Confirm -> ConfirmScreen(vm, me, route, nav)
+                is Route.Success -> SuccessScreen(route.txn, nav)
+                is Route.TxnDetail -> TxnDetailScreen(vm, route.id, nav)
+                is Route.QrShow -> QrShowScreen(me, nav)
+                is Route.ScanResult -> ScanResultScreen(route.raw, nav)
+            }
+        }
+        val isTab = route is Route.Home || route is Route.Statement || route is Route.Help || route is Route.Menu
+        if (isTab) BottomBar(route, nav, scan)
+    }
+}
+
+@Composable
+fun BottomBar(current: Route, nav: Nav, onScan: () -> Unit) {
+    Row(Modifier.fillMaxWidth().background(Pal.Card).padding(top = 6.dp, bottom = 6.dp), verticalAlignment = Alignment.Bottom) {
+        NavTab(R.drawable.ic_nav_home, "Home", current is Route.Home) { nav.tab(Route.Home) }
+        NavTab(R.drawable.ic_nav_statement, "Statement", current is Route.Statement) { nav.tab(Route.Statement) }
+        Box(Modifier.weight(1f).height(44.dp)) {
+            Box(
+                Modifier.align(Alignment.TopCenter).offset(y = (-16).dp).size(58.dp)
+                    .clip(CircleShape).background(Pal.Green).clickable(onClick = onScan),
+                contentAlignment = Alignment.Center,
+            ) { AppIcon(R.drawable.ic_nav_qr, size = 30.dp) }
+        }
+        NavTab(R.drawable.ic_nav_support, "Support", current is Route.Help) { nav.tab(Route.Help) }
+        NavTab(R.drawable.ic_nav_more, "More", current is Route.Menu) { nav.tab(Route.Menu) }
+    }
+}
+
+@Composable
+private fun RowScope.NavTab(icon: Int, label: String, selected: Boolean, onClick: () -> Unit) {
+    Column(Modifier.weight(1f).clickable(onClick = onClick), horizontalAlignment = Alignment.CenterHorizontally) {
+        AppIcon(icon)
+        Text(label, fontSize = 11.sp, color = if (selected) Pal.Green else Pal.Muted)
+    }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/MenuAdminScreens.kt ---
+
+package com.placeholder.wallet
+
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+private data class MenuItem(val icon: Int, val title: String, val sub: String, val toggle: Boolean? = null)
+
+// Text copied from the menu screenshots. Taps do nothing yet, except Logout and Admin panel.
+private val MENU_SECTIONS = listOf(
+    "My Accounts" to listOf(
+        MenuItem(R.drawable.ic_nid, "NID Verification", "Update your NID Details"),
+        MenuItem(R.drawable.ic_business_accounts, "Business Accounts", "View your associated business accounts"),
+        MenuItem(R.drawable.ic_transaction_limits, "Transaction Limits", "View your transaction limits"),
+        MenuItem(R.drawable.ic_devices, "Devices & Credentials", "Manage your devices, credentials & notification IDs"),
+        MenuItem(R.drawable.ic_bank_accounts, "Bank Accounts", "Manage your saved and linked bank accounts"),
+        MenuItem(R.drawable.ic_my_payments, "My Payments", "View your saved & scheduled payments"),
+    ),
+    "Settings" to listOf(
+        MenuItem(R.drawable.ic_appearance, "Appearance", "Choose your preferred theme"),
+        MenuItem(R.drawable.ic_language, "Language", "Choose your preferred Language"),
+        MenuItem(R.drawable.ic_notifications, "Notifications", "Your wallet activity alerts"),
+    ),
+    "Permission" to listOf(
+        MenuItem(R.drawable.ic_schedule_payment, "Schedule Payment", "Schedule your payment", false),
+        MenuItem(R.drawable.ic_request_money, "Request Money", "Enable Request Money to receive money requests", true),
+        MenuItem(R.drawable.ic_offline_payment, "Offline Payment", "Make offline payment using NFC or QR", false),
+    ),
+    "Security" to listOf(
+        MenuItem(R.drawable.ic_change_mpin, "Change MPIN", "Change your MPIN"),
+        MenuItem(R.drawable.ic_biometric, "Use Biometric", "Set biometrics for login, payment, or both"),
+    ),
+    "Help & FAQs" to listOf(
+        MenuItem(R.drawable.ic_customer_support, "Customer Support", "Raise a ticket or view progress of your tickets"),
+        MenuItem(R.drawable.ic_help_faq, "Help & FAQs", "FAQs regarding all generic queries"),
+        MenuItem(R.drawable.ic_tariffs, "Tariffs", "View the tariffs levied in all applicable services"),
+        MenuItem(R.drawable.ic_cashpoint, "Cashpoint", "View a map to find cashpoints near you"),
+    ),
+    "Offers & Campaigns" to listOf(
+        MenuItem(R.drawable.ic_offers, "Offers & Promocodes", "View all offers & available promocodes"),
+        MenuItem(R.drawable.ic_rewards, "Rewards", "View all rewards you've earned"),
+    ),
+    "About" to listOf(
+        MenuItem(R.drawable.ic_contact_us, "Contact Us", "Have any queries? Contact us"),
+        MenuItem(R.drawable.ic_about_us, "About Us", "Know about the app"),
+        MenuItem(R.drawable.ic_update, "Check for update", "Version: 1.0"),
+    ),
+)
+
+@Composable
+fun MenuScreen(vm: WalletViewModel, me: User, nav: Nav) {
+    val toggles = remember { mutableStateMapOf<String, Boolean>() }
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        item { TopBar("Menu", null) }
+        item {
+            Panel(onClick = { nav.push(Route.Profile) }) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Avatar(me, 56.dp)
+                    Column(Modifier.weight(1f).padding(start = 12.dp)) {
+                        Text(me.name, color = Pal.Ink, fontWeight = FontWeight.Bold)
+                        Text(me.phone, color = Pal.Muted, fontSize = 12.sp)
+                    }
+                    AppIcon(R.drawable.ic_chevron_right)
+                }
+            }
+        }
+        if (me.isAdmin) item { MenuRow(MenuItem(R.drawable.ic_admin, "Admin panel", "Licence keys and user access"), null) { nav.push(Route.Admin) } }
+        MENU_SECTIONS.forEach { (section, rows) ->
+            item { Text(section, color = Pal.Muted, fontSize = 13.sp, modifier = Modifier.padding(top = 12.dp)) }
+            items(rows) { r ->
+                val on = r.toggle?.let { toggles[r.title] ?: it }
+                MenuRow(r, on) { if (r.toggle != null) toggles[r.title] = !(on ?: false) }
+            }
+        }
+        item { Spacer(Modifier.height(8.dp)); MenuRow(MenuItem(R.drawable.ic_logout, "Logout", "Log out of your account"), null) { vm.act { logout() } } }
+    }
+}
+
+@Composable
+private fun MenuRow(item: MenuItem, on: Boolean?, onClick: () -> Unit) {
+    Row(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+        AppIcon(item.icon, size = 26.dp)
+        Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
+            Text(item.title, color = Pal.Ink, fontWeight = FontWeight.Medium)
+            Text(item.sub, color = Pal.Muted, fontSize = 12.sp)
+        }
+        if (on != null) Switch(checked = on, onCheckedChange = { onClick() })
+    }
+}
+
+@Composable
+fun HelpScreen(nav: Nav) {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        TopBar("Help and Support", null)
+        Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Panel {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("Report issues with a tap!", color = Pal.Ink, fontWeight = FontWeight.Bold)
+                        Text("Content for this page is not decided yet.", color = Pal.Muted, fontSize = 12.sp)
+                    }
+                    AppIcon(R.drawable.ic_raise_issue, size = 36.dp)
+                }
+            }
+            // TODO for the agent: Help & FAQs list and Grievance / support contacts, as in helpandsupportpic.
+            Panel { Row(verticalAlignment = Alignment.CenterVertically) { AppIcon(R.drawable.ic_get_support); Text("  GET SUPPORT", color = Pal.Green, fontWeight = FontWeight.Bold) } }
+        }
+    }
+}
+
+@Composable
+fun AdminScreen(vm: WalletViewModel, nav: Nav) {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        TopBar("Admin panel", { nav.pop() })
+        Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Text("Users", color = Pal.Ink, fontWeight = FontWeight.Bold)
+            vm.db.users.forEach { u ->
+                Panel {
+                    Text(u.name + if (u.isAdmin) "  (admin)" else "", color = Pal.Ink, fontWeight = FontWeight.Medium)
+                    Text("${u.phone}  •  ${money(u.balance)}", color = Pal.Muted, fontSize = 12.sp)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text("App enabled", color = Pal.Ink, modifier = Modifier.weight(1f))
+                        Switch(checked = u.enabled, onCheckedChange = { vm.act { setUserEnabled(u.phone, it) } })
+                    }
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text("Can load money", color = Pal.Ink, modifier = Modifier.weight(1f))
+                        Switch(checked = u.canLoad, onCheckedChange = { vm.act { setUserCanLoad(u.phone, it) } })
+                    }
+                }
+            }
+            Text("Licence keys", color = Pal.Ink, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 8.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                GhostButton("New key (can load)", Modifier.weight(1f)) { vm.act { createKey(true) } }
+                GhostButton("New key (no load)", Modifier.weight(1f)) { vm.act { createKey(false) } }
+            }
+            vm.db.keys.forEach { k ->
+                Panel {
+                    Text(k.key, color = Pal.Ink, fontWeight = FontWeight.Bold)
+                    Text(
+                        (if (!k.active) "Revoked" else if (k.usedBy != null) "Used by ${k.usedBy}" else "Unused") +
+                            (if (k.canLoad) "  •  can load" else "") + (if (k.isAdmin) "  •  admin" else ""),
+                        color = Pal.Muted, fontSize = 12.sp,
+                    )
+                    if (k.active) TextButton(onClick = { vm.act { revokeKey(k.key) } }) { Text("Revoke", color = Pal.Red) }
+                }
+            }
+        }
+    }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/QrScreens.kt ---
+
+package com.placeholder.wallet
+
+import android.content.Intent
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.asImageBitmap
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.put
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+@Composable
+fun QrShowScreen(me: User, nav: Nav) {
+    val ctx = LocalContext.current
+    val appName = stringResource(R.string.app_name)
+    var tab by remember { mutableStateOf(0) }
+    val payload = remember(me.phone, me.name) {
+        buildJsonObject { put("type", "wallet"); put("name", me.name); put("phone", me.phone); put("wallet", appName) }.toString()
+    }
+    val bmp = remember(payload) { qrBitmap(payload) }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        TopBar("Receive Money", { nav.pop() })
+        Row(Modifier.padding(horizontal = 16.dp)) {
+            listOf("My QR", "Favorite QR").forEachIndexed { i, t ->
+                Text(
+                    t, color = if (tab == i) Pal.Green else Pal.Muted, fontWeight = FontWeight.Medium,
+                    modifier = Modifier.weight(1f).clickable { tab = i }.padding(12.dp), textAlign = TextAlign.Center,
+                )
+            }
+        }
+        if (tab == 0) {
+            Column(Modifier.fillMaxWidth().padding(16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Box(Modifier.clip(RoundedCornerShape(14.dp)).background(Color.White).padding(14.dp)) {
+                    Image(bmp.asImageBitmap(), contentDescription = "My QR code", modifier = Modifier.size(260.dp))
+                }
+                Text(me.name, color = Pal.Ink, fontSize = 18.sp, fontWeight = FontWeight.Medium, modifier = Modifier.padding(top = 12.dp))
+                Text(me.phone, color = Pal.Muted)
+                Text("Show this QR code to receive money", color = Pal.Muted, fontSize = 12.sp, modifier = Modifier.padding(top = 8.dp))
+                Row(Modifier.padding(top = 20.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    GhostButton("Download QR", Modifier.weight(1f)) {
+                        val ok = saveBitmap(ctx, bmp, "qr_${me.phone}")
+                        Toast.makeText(ctx, if (ok) "QR saved to gallery" else "Could not save QR", Toast.LENGTH_SHORT).show()
+                    }
+                    GhostButton("Share", Modifier.weight(1f)) {
+                        val i = Intent(Intent.ACTION_SEND).apply { type = "text/plain"; putExtra(Intent.EXTRA_TEXT, "Pay ${me.name} (${me.phone}) on $appName") }
+                        ctx.startActivity(Intent.createChooser(i, null))
+                    }
+                }
+            }
+        } else {
+            Text("Favorite QR codes are not set up yet.", color = Pal.Muted, modifier = Modifier.padding(16.dp))
+        }
+    }
+}
+
+/** Shows every field found in the scanned QR, then lets the user pay if the QR has a payable target. */
+@Composable
+fun ScanResultScreen(raw: String, nav: Nav) {
+    val s = remember(raw) { parseQr(raw) }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        TopBar("Scan Result", { nav.pop() })
+        Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Panel {
+                Text("${s.fields.size} field${if (s.fields.size == 1) "" else "s"} found in this QR", color = Pal.Muted, fontSize = 12.sp)
+                s.fields.forEach { (k, v) -> Kv(k, v) }
+            }
+            val target = s.target
+            if (target != null) {
+                GreenButton("Pay") { nav.replaceTop(Route.SendDetails(target)) }
+            } else {
+                Text("This QR has no payable details.", color = Pal.Red)
+            }
+        }
+    }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/AuthScreens.kt ---
+
+package com.placeholder.wallet
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+@Composable
+fun ActivationScreen(vm: WalletViewModel) {
+    var phone by remember { mutableStateOf("") }
+    var key by remember { mutableStateOf("") }
+    var err by remember { mutableStateOf("") }
+    Column(
+        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(24.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Spacer(Modifier.height(48.dp))
+        AppIcon(R.drawable.ic_logo, size = 88.dp)
+        Spacer(Modifier.height(12.dp))
+        Text(stringResource(R.string.app_name), color = Pal.Green, fontSize = 30.sp, fontWeight = FontWeight.Bold)
+        Text("Enter your mobile number and licence key", color = Pal.Muted)
+        Spacer(Modifier.height(24.dp))
+        Field("Mobile number", phone, { phone = it.filter(Char::isDigit) }, keyboard = KeyboardType.Phone)
+        Spacer(Modifier.height(12.dp))
+        Field("Licence key", key, { key = it.uppercase() })
+        if (err.isNotEmpty()) Text(err, color = Pal.Red, modifier = Modifier.padding(top = 8.dp))
+        Spacer(Modifier.height(16.dp))
+        GreenButton("Activate / Login") {
+            vm.act { activate(phone, key) }.onFailure { err = it.message ?: "Failed" }
+        }
+    }
+}
+
+@Composable
+fun BlockedScreen(vm: WalletViewModel) {
+    Column(Modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.Center, horizontalAlignment = Alignment.CenterHorizontally) {
+        Text("This app has been switched off for your account by the admin.", color = Pal.Ink, textAlign = TextAlign.Center)
+        Spacer(Modifier.height(16.dp))
+        GhostButton("Log out") { vm.act { logout() } }
+    }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/ProfileScreens.kt ---
+
+package com.placeholder.wallet
+
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+@Composable
+fun ProfileScreen(vm: WalletViewModel, me: User, nav: Nav) {
+    val hide = vm.db.hideBalance
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        TopBar("Profile", { nav.pop() })
+        Column(Modifier.padding(horizontal = 16.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Box {
+                Avatar(me, 110.dp)
+                AppIcon(R.drawable.ic_edit_pencil, Modifier.align(Alignment.TopEnd).clickable { nav.push(Route.EditProfile) })
+            }
+            Text(me.name, color = Pal.Ink, fontSize = 18.sp, fontWeight = FontWeight.Medium)
+            Text(me.phone, color = Pal.Muted)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                AppIcon(R.drawable.ic_verified); Text(if (me.isAdmin) "  ADMIN" else "  ACTIVE", color = Pal.Green, fontSize = 12.sp)
+            }
+            Panel {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    AppIcon(R.drawable.ic_wallet)
+                    Column(Modifier.weight(1f).padding(start = 10.dp)) {
+                        Text(if (hide) "NPR XXXX.XX" else money(me.balance), color = Pal.Ink, fontWeight = FontWeight.Bold)
+                        Text("Balance", color = Pal.Muted, fontSize = 12.sp)
+                    }
+                    IconButton(onClick = { vm.act { setHideBalance(!hide) } }) {
+                        AppIcon(if (hide) R.drawable.ic_eye_hidden else R.drawable.ic_eye_open)
+                    }
+                    AppIcon(R.drawable.ic_reward)
+                    Text(if (hide) " XXXX.XX" else " " + num(me.points.toDouble()), color = Pal.Ink, fontWeight = FontWeight.Bold)
+                }
+            }
+            Panel {
+                ProfileRow(R.drawable.ic_my_information, "My Information", "View your personal details") { nav.push(Route.EditProfile) }
+                // The rows below are display only for now (owner has not decided what they do).
+                ProfileRow(R.drawable.ic_devices, "Devices & Credentials", "Manage your devices, credentials & notification IDs") {}
+                ProfileRow(R.drawable.ic_bank_accounts, "Bank Accounts", "Manage your linked and saved bank accounts") {}
+                ProfileRow(R.drawable.ic_transaction_limits, "Transaction Limits", "View your transaction limits") {}
+                ProfileRow(R.drawable.ic_offers, "Offers & Promocodes", "View all offers & available promocodes") {}
+            }
+        }
+    }
+}
+
+@Composable
+private fun ProfileRow(icon: Int, title: String, sub: String, onClick: () -> Unit) {
+    Row(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        AppIcon(icon, size = 28.dp)
+        Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
+            Text(title, color = Pal.Ink, fontWeight = FontWeight.Medium)
+            Text(sub, color = Pal.Muted, fontSize = 12.sp)
+        }
+    }
+}
+
+@Composable
+fun EditProfileScreen(vm: WalletViewModel, me: User, nav: Nav) {
+    val ctx = LocalContext.current
+    var name by remember { mutableStateOf(me.name) }
+    var phone by remember { mutableStateOf(me.phone) }
+    var email by remember { mutableStateOf(me.email) }
+    var address by remember { mutableStateOf(me.address) }
+    var photo by remember { mutableStateOf<String?>(null) }
+    var err by remember { mutableStateOf("") }
+    val picker = rememberLauncherForActivityResult(ActivityResultContracts.GetContent()) { uri ->
+        if (uri != null) photo = copyPhoto(ctx, uri, me.phone)
+    }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        TopBar("My Information", { nav.pop() })
+        Column(Modifier.padding(horizontal = 16.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Avatar(me.copy(photoPath = photo ?: me.photoPath), 110.dp, Modifier.clickable { picker.launch("image/*") })
+            Text("Tap the photo to change it", color = Pal.Muted, fontSize = 12.sp)
+            // "other details" are not decided yet: email and address are only a starting point.
+            Field("Full name", name, { name = it })
+            Field("Mobile number", phone, { phone = it.filter(Char::isDigit) }, keyboard = KeyboardType.Phone)
+            Field("Email", email, { email = it }, keyboard = KeyboardType.Email)
+            Field("Address", address, { address = it })
+            if (err.isNotEmpty()) Text(err, color = Pal.Red)
+            GreenButton("Save") {
+                vm.act { updateProfile(me.phone, name, phone, email, address, photo) }
+                    .onSuccess { nav.pop() }
+                    .onFailure { err = it.message ?: "Failed" }
+            }
+        }
+    }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/Utils.kt ---
+
+package com.placeholder.wallet
+
+import android.content.ContentValues
+import android.content.Context
+import android.graphics.Bitmap
+import android.net.Uri
+import android.provider.MediaStore
+import com.google.android.gms.codescanner.GmsBarcodeScannerOptions
+import com.google.android.gms.codescanner.GmsBarcodeScanning
+import com.google.mlkit.vision.barcode.common.Barcode
+import com.google.zxing.BarcodeFormat
+import com.google.zxing.qrcode.QRCodeWriter
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.jsonObject
+import java.io.File
+
+val BANKS = listOf(
+    "Agricultural Development Bank Ltd.", "Best Finance Company Ltd.", "Central Finance Ltd.",
+    "Citizens Bank Intl. Ltd", "Everest Bank Ltd.", "Excel Development Bank Ltd.",
+    "Garima Bikas Bank Ltd.", "Global IME Bank Ltd.", "Goodwill Finance Ltd.",
+    "Green Development Bank Ltd.", "Guheswori Merchant Banking & Finance Ltd.",
+) // starter list copied from the screenshot; the agent must complete it
+
+val PURPOSES = listOf("Bill sharing", "Family Expenses", "Groceries", "Lend/Borrow", "Personal Use", "Ride Sharing")
+// some purpose labels are cut off in the screenshot, so confirm the exact text
+
+fun qrBitmap(text: String, size: Int = 720): Bitmap {
+    val m = QRCodeWriter().encode(text, BarcodeFormat.QR_CODE, size, size)
+    val bmp = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
+    for (x in 0 until size) for (y in 0 until size) {
+        bmp.setPixel(x, y, if (m[x, y]) android.graphics.Color.BLACK else android.graphics.Color.WHITE)
+    }
+    return bmp
+}
+
+fun saveBitmap(ctx: Context, bmp: Bitmap, name: String): Boolean = runCatching {
+    val cv = ContentValues().apply {
+        put(MediaStore.Images.Media.DISPLAY_NAME, "$name.png")
+        put(MediaStore.Images.Media.MIME_TYPE, "image/png")
+        put(MediaStore.Images.Media.RELATIVE_PATH, "Pictures/Wallet")
+    }
+    val uri = ctx.contentResolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, cv)!!
+    ctx.contentResolver.openOutputStream(uri)!!.use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
+}.isSuccess
+
+fun copyPhoto(ctx: Context, uri: Uri, phone: String): String? = runCatching {
+    val f = File(ctx.filesDir, "avatar_${phone}_${System.currentTimeMillis()}.jpg")
+    ctx.contentResolver.openInputStream(uri)!!.use { i -> f.outputStream().use { o -> i.copyTo(o) } }
+    f.absolutePath
+}.getOrNull()
+
+/** Opens Google's built-in QR scanner. The agent should replace it with a custom camera screen that matches the screenshot. */
+fun startScan(ctx: Context, onRaw: (String) -> Unit, onError: (String) -> Unit) {
+    val opts = GmsBarcodeScannerOptions.Builder().setBarcodeFormats(Barcode.FORMAT_QR_CODE).build()
+    GmsBarcodeScanning.getClient(ctx, opts).startScan()
+        .addOnSuccessListener { b -> val raw = b.rawValue; if (raw != null) onRaw(raw) else onError("Empty QR code") }
+        .addOnFailureListener { e -> onError(e.message ?: "Scan cancelled") }
+}
+
+/** Everything found inside a scanned QR, plus a payable target if one can be built from it. */
+data class Scanned(val fields: List<Pair<String, String>>, val target: Target?)
+
+private fun prettify(key: String): String =
+    key.replace(Regex("([a-z])([A-Z])"), "\$1 \$2").replaceFirstChar { it.uppercase() }
+
+/**
+ * Expected QR format (JSON). Any extra keys are shown too, so the number of fields is detected automatically.
+ *  wallet:   {"type":"wallet","name":"..","phone":"..","wallet":".."}
+ *  bank:     {"type":"bank","name":"..","account":"..","bank":".."}
+ *  merchant: {"type":"merchant","merchantName":"..","merchantCode":".."}
+ */
+fun parseQr(raw: String): Scanned {
+    val obj = runCatching { Json.parseToJsonElement(raw).jsonObject }.getOrNull()
+        ?: return Scanned(listOf("Data" to raw), null)
+    val m = obj.mapValues { (it.value as? JsonPrimitive)?.contentOrNull ?: it.value.toString() }
+    val fields = m.entries.map { prettify(it.key) to it.value }
+    val type = (m["type"] ?: "").lowercase()
+    val target = when {
+        type == "merchant" || m.containsKey("merchantCode") ->
+            Target(Kind.MERCHANT, m["merchantName"] ?: m["name"] ?: "Merchant", m["merchantCode"] ?: "")
+        type == "bank" || m.containsKey("account") ->
+            Target(Kind.BANK, m["name"] ?: "", m["account"] ?: "", m["bank"] ?: "")
+        m.containsKey("phone") -> Target(Kind.WALLET, m["name"] ?: "", m["phone"] ?: "")
+        else -> null
+    }
+    return Scanned(fields, target)
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/Theme.kt ---
+
+package com.placeholder.wallet
+
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+
+/** Colours are estimates from the screenshots. The coding agent should sample exact values. */
+object Pal {
+    val Bg = Color(0xFF0F1519)
+    val Card = Color(0xFF1B252B)
+    val Card2 = Color(0xFF232F36)
+    val Ink = Color(0xFFEEF2F0)
+    val Muted = Color(0xFF8A9AA2)
+    val Green = Color(0xFF62C23D)
+    val Red = Color(0xFFFF7A7A)
+    val Line = Color(0xFF2F3D45)
+}
+
+@Composable
+fun WalletTheme(content: @Composable () -> Unit) {
+    MaterialTheme(
+        colorScheme = darkColorScheme(
+            primary = Pal.Green, onPrimary = Color(0xFF0B1A07),
+            background = Pal.Bg, onBackground = Pal.Ink,
+            surface = Pal.Card, onSurface = Pal.Ink,
+        ),
+        content = content,
+    )
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/Nav.kt ---
+
+package com.placeholder.wallet
+
+import androidx.compose.runtime.mutableStateListOf
+
+sealed interface Route {
+    data object Home : Route
+    data object Statement : Route
+    data object Help : Route
+    data object Menu : Route
+    data object Profile : Route
+    data object EditProfile : Route
+    data object Admin : Route
+    data object LoadMoney : Route
+    data object LoadVia : Route
+    data class LoadCard(val intl: Boolean) : Route
+    data class Send(val bank: Boolean) : Route
+    data class SendDetails(val target: Target) : Route
+    data class Confirm(val target: Target, val amount: Double, val purpose: String, val remarks: String) : Route
+    data class Success(val txn: Txn) : Route
+    data class TxnDetail(val id: String) : Route
+    data object QrShow : Route
+    data class ScanResult(val raw: String) : Route
+}
+
+class Nav {
+    val stack = mutableStateListOf<Route>(Route.Home)
+    val current: Route get() = stack.last()
+    fun push(r: Route) { stack.add(r) }
+    fun pop() { if (stack.size > 1) stack.removeAt(stack.lastIndex) }
+    fun replaceTop(r: Route) { stack[stack.lastIndex] = r }
+    fun toHome() { stack.clear(); stack.add(Route.Home) }
+    fun tab(r: Route) { stack.clear(); stack.add(Route.Home); if (r != Route.Home) stack.add(r) }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/Components.kt ---
+
+package com.placeholder.wallet
+
+import androidx.annotation.DrawableRes
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.*
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import coil.compose.AsyncImage
+import java.io.File
+import java.util.Locale
+
+fun num(v: Double): String = String.format(Locale.US, "%,.2f", v)
+fun money(v: Double): String = "NPR " + num(v)
+
+/** Every icon in the app goes through here. Drop your own drawable with the same file name to replace it. */
+@Composable
+fun AppIcon(@DrawableRes id: Int, modifier: Modifier = Modifier, size: Dp = 24.dp) {
+    Icon(painterResource(id), contentDescription = null, tint = Color.Unspecified, modifier = modifier.size(size))
+}
+
+@Composable
+fun TopBar(title: String, onBack: (() -> Unit)?, actions: @Composable RowScope.() -> Unit = {}) {
+    Row(Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        if (onBack != null) IconButton(onClick = onBack) { AppIcon(R.drawable.ic_back) }
+        Text(
+            title, color = Pal.Ink, fontSize = 18.sp, fontWeight = FontWeight.Medium,
+            modifier = Modifier.weight(1f).padding(start = if (onBack == null) 8.dp else 0.dp),
+        )
+        actions()
+    }
+}
+
+@Composable
+fun GreenButton(text: String, modifier: Modifier = Modifier, enabled: Boolean = true, onClick: () -> Unit) {
+    Button(
+        onClick = onClick, enabled = enabled,
+        modifier = modifier.fillMaxWidth().height(50.dp), shape = RoundedCornerShape(10.dp),
+        colors = ButtonDefaults.buttonColors(
+            containerColor = Pal.Green, contentColor = Color(0xFF0B1A07),
+            disabledContainerColor = Pal.Card2, disabledContentColor = Pal.Muted,
+        ),
+    ) { Text(text.uppercase(), fontWeight = FontWeight.Bold) }
+}
+
+@Composable
+fun GhostButton(text: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
+    Button(
+        onClick = onClick, modifier = modifier.fillMaxWidth().height(50.dp), shape = RoundedCornerShape(10.dp),
+        colors = ButtonDefaults.buttonColors(containerColor = Pal.Card2, contentColor = Pal.Ink),
+    ) { Text(text.uppercase(), fontWeight = FontWeight.Bold) }
+}
+
+@Composable
+fun Panel(modifier: Modifier = Modifier, onClick: (() -> Unit)? = null, content: @Composable ColumnScope.() -> Unit) {
+    var m = modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Pal.Card)
+    if (onClick != null) m = m.clickable(onClick = onClick)
+    Column(m.padding(14.dp), content = content)
+}
+
+@Composable
+fun Kv(k: String, v: String) {
+    Row(Modifier.fillMaxWidth().padding(vertical = 6.dp)) {
+        Text(k, color = Pal.Muted, modifier = Modifier.weight(1f))
+        Text(v.ifBlank { "-" }, color = Pal.Ink, modifier = Modifier.weight(1.4f))
+    }
+}
+
+@Composable
+fun BalanceCard(vm: WalletViewModel, me: User, modifier: Modifier = Modifier) {
+    val hide = vm.db.hideBalance
+    Panel(modifier) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            AppIcon(R.drawable.ic_wallet)
+            Column(Modifier.weight(1f).padding(start = 10.dp)) {
+                Text(if (hide) "NPR XXXX.XX" else money(me.balance), color = Pal.Ink, fontWeight = FontWeight.Bold)
+                Text("Balance", color = Pal.Muted, fontSize = 12.sp)
+            }
+            IconButton(onClick = { vm.act { setHideBalance(!hide) } }) {
+                AppIcon(if (hide) R.drawable.ic_eye_hidden else R.drawable.ic_eye_open)
+            }
+        }
+    }
+}
+
+@Composable
+fun Avatar(user: User, size: Dp, modifier: Modifier = Modifier) {
+    Box(
+        modifier.size(size).clip(CircleShape).background(Pal.Card2).border(2.dp, Pal.Green, CircleShape),
+        contentAlignment = Alignment.Center,
+    ) {
+        val path = user.photoPath
+        if (path != null && File(path).exists()) {
+            AsyncImage(model = File(path), contentDescription = null, contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize())
+        } else {
+            Text(user.name.take(1).uppercase(), color = Pal.Ink, fontWeight = FontWeight.Bold)
+        }
+    }
+}
+
+@Composable
+fun Field(
+    label: String, value: String, onChange: (String) -> Unit,
+    modifier: Modifier = Modifier, keyboard: KeyboardType = KeyboardType.Text,
+) {
+    OutlinedTextField(
+        value = value, onValueChange = onChange, label = { Text(label) }, singleLine = true,
+        keyboardOptions = KeyboardOptions(keyboardType = keyboard),
+        modifier = modifier.fillMaxWidth(),
+        colors = OutlinedTextFieldDefaults.colors(
+            focusedBorderColor = Pal.Green, unfocusedBorderColor = Pal.Line,
+            focusedTextColor = Pal.Ink, unfocusedTextColor = Pal.Ink,
+            focusedLabelColor = Pal.Green, unfocusedLabelColor = Pal.Muted, cursorColor = Pal.Green,
+        ),
+    )
+}
+
+@Composable
+fun PickerField(label: String, value: String, onClick: () -> Unit) {
+    Column(Modifier.fillMaxWidth()) {
+        Text(label, color = Pal.Muted, fontSize = 12.sp)
+        Row(
+            Modifier.fillMaxWidth().padding(top = 4.dp).clip(RoundedCornerShape(8.dp))
+                .background(Pal.Card2).clickable(onClick = onClick).padding(14.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text(value, color = Pal.Ink, modifier = Modifier.weight(1f))
+            AppIcon(R.drawable.ic_chevron_down)
+        }
+    }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/HomeScreen.kt ---
+
+package com.placeholder.wallet
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+@Composable
+fun HomeScreen(vm: WalletViewModel, me: User, nav: Nav) {
+    var editPoints by remember { mutableStateOf(false) }
+    val hide = vm.db.hideBalance
+    LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        item {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Avatar(me, 42.dp, Modifier.clickable { nav.push(Route.Profile) })
+                Text("Hi, ${me.name}", color = Pal.Ink, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f).padding(start = 10.dp))
+                // placeholders: no action yet
+                AppIcon(R.drawable.ic_search, Modifier.padding(6.dp))
+                AppIcon(R.drawable.ic_bell, Modifier.padding(6.dp))
+                AppIcon(R.drawable.ic_chatbot, Modifier.padding(6.dp))
+            }
+        }
+        item {
+            Panel {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    AppIcon(R.drawable.ic_wallet)
+                    Column(Modifier.weight(1f).padding(start = 10.dp)) {
+                        Text(if (hide) "NPR XXXX.XX" else money(me.balance), color = Pal.Ink, fontWeight = FontWeight.Bold)
+                        Text("Balance", color = Pal.Muted, fontSize = 12.sp)
+                    }
+                    IconButton(onClick = { vm.act { setHideBalance(!hide) } }) {
+                        AppIcon(if (hide) R.drawable.ic_eye_hidden else R.drawable.ic_eye_open)
+                    }
+                    Row(Modifier.clickable { editPoints = true }.padding(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                        AppIcon(R.drawable.ic_reward)
+                        Column(Modifier.padding(start = 6.dp)) {
+                            Text(if (hide) "XXXX.XX" else num(me.points.toDouble()), color = Pal.Ink, fontWeight = FontWeight.Bold)
+                            Text("Reward Points", color = Pal.Muted, fontSize = 11.sp)
+                        }
+                    }
+                }
+                Spacer(Modifier.height(14.dp))
+                Row(Modifier.fillMaxWidth()) {
+                    QuickAction(R.drawable.ic_load_money, "Load Money") { nav.push(Route.LoadMoney) }
+                    QuickAction(R.drawable.ic_send_money, "Send Money") { nav.push(Route.Send(false)) }
+                    QuickAction(R.drawable.ic_bank_transfer, "Bank Transfer") { nav.push(Route.Send(true)) }
+                    QuickAction(R.drawable.ic_remittance, "Remittance") { /* action not decided yet */ }
+                }
+            }
+        }
+        // The sections below are display only: tapping does nothing (owner's decision).
+        item {
+            ServiceSection("Utility & Bill Payments", listOf(
+                R.drawable.ic_topup_data to "Topup & Data", R.drawable.ic_electricity to "Electricity",
+                R.drawable.ic_khanepani to "Khanepani", R.drawable.ic_internet to "Internet",
+                R.drawable.ic_govt_payment to "Govt. Payment", R.drawable.ic_data_voice_pack to "Data/Voice Pack",
+                R.drawable.ic_education_fee to "Education Fee",
+            ))
+        }
+        item {
+            ServiceSection("Travels & Ticketing", listOf(
+                R.drawable.ic_airlines to "Airlines", R.drawable.ic_intl_airlines to "Intl Airlines",
+                R.drawable.ic_hotels to "Hotels", R.drawable.ic_bus_ticket to "Bus Ticket",
+                R.drawable.ic_movies to "Movies", R.drawable.ic_ntag_topup to "N-Tag Topup", R.drawable.ic_events to "Events",
+            ))
+        }
+        item {
+            ServiceSection("Insurance", listOf(
+                R.drawable.ic_insurance_life to "Super Term Life", R.drawable.ic_insurance_health to "Sahara Health",
+                R.drawable.ic_insurance_business to "Business Care",
+            ))
+        }
+        // TODO for the agent: Agent Services, banners, Featured Services, Merchant Spotlight,
+        // Financial Payments and Loan & Investment exist in homepage2-scroll / homepage-3-scroll.
+    }
+    if (editPoints) PointsDialog(me.points, onSave = { vm.act { setPoints(me.phone, it) }; editPoints = false }, onClose = { editPoints = false })
+}
+
+@Composable
+private fun RowScope.QuickAction(icon: Int, label: String, onClick: () -> Unit) {
+    Column(Modifier.weight(1f).clickable(onClick = onClick).padding(4.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+        AppIcon(icon, size = 30.dp)
+        Text(label, color = Pal.Ink, fontSize = 12.sp, textAlign = TextAlign.Center)
+    }
+}
+
+@Composable
+fun ServiceSection(title: String, items: List<Pair<Int, String>>) {
+    Panel {
+        Text(title, color = Pal.Ink, fontWeight = FontWeight.Medium)
+        items.chunked(4).forEach { row ->
+            Row(Modifier.fillMaxWidth().padding(top = 14.dp)) {
+                row.forEach { (icon, label) ->
+                    Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+                        AppIcon(icon, size = 28.dp)
+                        Text(label, color = Pal.Ink, fontSize = 11.sp, textAlign = TextAlign.Center)
+                    }
+                }
+                repeat(4 - row.size) { Spacer(Modifier.weight(1f)) }
+            }
+        }
+    }
+}
+
+@Composable
+private fun PointsDialog(current: Int, onSave: (Int) -> Unit, onClose: () -> Unit) {
+    var text by remember { mutableStateOf(current.toString()) }
+    AlertDialog(
+        onDismissRequest = onClose,
+        title = { Text("Edit reward points") },
+        text = { Field("Points", text, { text = it.filter(Char::isDigit) }, keyboard = KeyboardType.Number) },
+        confirmButton = { TextButton(onClick = { onSave(text.toIntOrNull() ?: 0) }) { Text("Save") } },
+        dismissButton = { TextButton(onClick = onClose) { Text("Cancel") } },
+    )
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/Models.kt ---
+
+package com.placeholder.wallet
+
+import kotlinx.serialization.Serializable
+
+/** PLACEHOLDER: the very first admin activates with this key. Change it before real use. */
+const val BOOTSTRAP_ADMIN_KEY = "ADMIN-0001"
+
+object Kind {
+    const val LOAD = "LOAD"
+    const val WALLET = "WALLET"
+    const val BANK = "BANK"
+    const val MERCHANT = "MERCHANT"
+}
+
+@Serializable
+data class User(
+    val phone: String,
+    val name: String,
+    val photoPath: String? = null,
+    val email: String = "",
+    val address: String = "",
+    val isAdmin: Boolean = false,
+    val enabled: Boolean = true,      // admin can switch the app off for a user
+    val canLoad: Boolean = false,     // set by the licence key / admin
+    val keyUsed: String = "",
+    val balance: Double = 0.0,
+    val points: Int = 0,              // "Fonepoints" / reward points, editable
+    val joined: Long = System.currentTimeMillis(),
+)
+
+@Serializable
+data class LicenceKey(
+    val key: String,
+    val canLoad: Boolean,
+    val isAdmin: Boolean = false,
+    val usedBy: String? = null,
+    val active: Boolean = true,
+)
+
+@Serializable
+data class Txn(
+    val id: String,
+    val kind: String,
+    val fromPhone: String,
+    val fromName: String,
+    val toName: String,
+    val toRef: String,            // receiver phone, bank account or merchant code
+    val bank: String = "",
+    val amount: Double,
+    val purpose: String = "",
+    val remarks: String = "",
+    val via: String = "",
+    val ts: Long,
+    val fromAfter: Double = 0.0,  // sender balance after this transaction
+    val toAfter: Double = 0.0,    // receiver balance after this transaction
+)
+
+@Serializable
+data class Db(
+    val users: List<User> = emptyList(),
+    val keys: List<LicenceKey> = listOf(LicenceKey(BOOTSTRAP_ADMIN_KEY, canLoad = true, isAdmin = true)),
+    val txns: List<Txn> = emptyList(),
+    val session: String? = null,
+    val hideBalance: Boolean = false,
+)
+
+/** Who money is going to. kind = WALLET | BANK | MERCHANT */
+data class Target(val kind: String, val name: String, val ref: String, val bank: String = "")
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/LoadScreens.kt ---
+
+package com.placeholder.wallet
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+@Composable
+fun LoadMoneyScreen(vm: WalletViewModel, me: User, nav: Nav) {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        TopBar("Load Money", { nav.pop() })
+        Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            BalanceCard(vm, me)
+            Panel {
+                Text("Load Options", color = Pal.Ink, fontWeight = FontWeight.Medium)
+                // Only "Load Via Card" is decided so far. The others are shown but do nothing.
+                LoadOption(R.drawable.ic_internet_banking, "Internet Banking", "You can load fund instantly from your e-banking.") {}
+                LoadOption(R.drawable.ic_load_via_card, "Load Via Card", "You can load fund instantly from Visa/MasterCard.") { nav.push(Route.LoadVia) }
+                LoadOption(R.drawable.ic_cash_points, "Cash Points", "We have cash points across the country.") {}
+            }
+        }
+    }
+}
+
+@Composable
+private fun LoadOption(icon: Int, title: String, sub: String, onClick: () -> Unit) {
+    Row(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        AppIcon(icon, size = 30.dp)
+        Column(Modifier.padding(start = 12.dp)) {
+            Text(title, color = Pal.Ink, fontWeight = FontWeight.Medium)
+            Text(sub, color = Pal.Muted, fontSize = 12.sp)
+        }
+    }
+}
+
+@Composable
+fun LoadViaScreen(nav: Nav) {
+    Column(Modifier.fillMaxSize()) {
+        TopBar("Load Via Card", { nav.pop() })
+        Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Panel(onClick = { nav.push(Route.LoadCard(false)) }) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    AppIcon(R.drawable.ic_card_domestic); Text("Domestic Card", color = Pal.Ink, modifier = Modifier.padding(start = 12.dp))
+                }
+            }
+            Panel(onClick = { nav.push(Route.LoadCard(true)) }) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    AppIcon(R.drawable.ic_card_international); Text("International Card", color = Pal.Ink, modifier = Modifier.padding(start = 12.dp))
+                }
+            }
+        }
+    }
+}
+
+/** No verification: any amount is added instantly, but only if the user is licensed (me.canLoad). */
+@Composable
+fun LoadCardScreen(vm: WalletViewModel, me: User, intl: Boolean, nav: Nav) {
+    var bank by remember { mutableStateOf("") }
+    var amount by remember { mutableStateOf("") }
+    var pick by remember { mutableStateOf(false) }
+    var err by remember { mutableStateOf("") }
+    Box(Modifier.fillMaxSize()) {
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+            TopBar(if (intl) "International Card" else "Domestic Card", { nav.pop() })
+            Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                BalanceCard(vm, me)
+                if (!me.canLoad) {
+                    Panel { Text("Your account is not licensed to load money. Ask the admin.", color = Pal.Red) }
+                } else Panel {
+                    if (!intl) { PickerField("Bank", bank.ifEmpty { "Select" }) { pick = true }; Spacer(Modifier.height(12.dp)) }
+                    Field("Amount (NPR)", amount, { amount = it.filter { c -> c.isDigit() || c == '.' } }, keyboard = KeyboardType.Decimal)
+                    Row(Modifier.padding(vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        listOf(500, 1000, 2000, 5000).forEach { add ->
+                            Text(
+                                "+ $add", color = Pal.Green, fontSize = 13.sp,
+                                modifier = Modifier.clip(RoundedCornerShape(6.dp)).border(1.dp, Pal.Green, RoundedCornerShape(6.dp))
+                                    .clickable { amount = ((amount.toDoubleOrNull() ?: 0.0) + add).toLong().toString() }
+                                    .padding(horizontal = 10.dp, vertical = 6.dp),
+                            )
+                        }
+                    }
+                    if (err.isNotEmpty()) Text(err, color = Pal.Red, modifier = Modifier.padding(bottom = 8.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        GhostButton("Clear", Modifier.weight(1f)) { amount = ""; bank = ""; err = "" }
+                        GreenButton("Check", Modifier.weight(1f)) {
+                            val a = amount.toDoubleOrNull() ?: 0.0
+                            if (!intl && bank.isEmpty()) { err = "Select a bank"; return@GreenButton }
+                            val via = if (intl) "International card" else "Domestic card ($bank)"
+                            vm.act { loadMoney(me.phone, a, via) }
+                                .onSuccess { nav.replaceTop(Route.Success(it)) }
+                                .onFailure { err = it.message ?: "Failed" }
+                        }
+                    }
+                }
+            }
+        }
+        if (pick) BankPicker(onPick = { bank = it; pick = false }, onClose = { pick = false })
+    }
+}
+
+@Composable
+fun BankPicker(onPick: (String) -> Unit, onClose: () -> Unit) {
+    var q by remember { mutableStateOf("") }
+    BackHandler(onBack = onClose)
+    Column(Modifier.fillMaxSize().background(Pal.Bg)) {
+        TopBar("Select Bank", onClose)
+        Box(Modifier.padding(horizontal = 16.dp)) { Field("Search Bank", q, { q = it }) }
+        LazyColumn {
+            items(BANKS.filter { it.contains(q, ignoreCase = true) }) { b ->
+                Text(b.uppercase(), color = Pal.Ink, fontSize = 13.sp, modifier = Modifier.fillMaxWidth().clickable { onPick(b) }.padding(16.dp))
+                HorizontalDivider(color = Pal.Line)
+            }
+        }
+    }
+}
+
+
+--- WalletApp/app/src/main/java/com/placeholder/wallet/StatementScreens.kt ---
+
+package com.placeholder.wallet
+
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+private fun isDebit(t: Txn, me: User) = t.kind != Kind.LOAD && t.fromPhone == me.phone
+
+private fun title(t: Txn, me: User) = when {
+    t.kind == Kind.LOAD -> "Loaded via ${t.via}"
+    t.kind == Kind.MERCHANT -> "Paid for ${t.toName}"
+    isDebit(t, me) -> "Fund Transferred to ${t.toName}"
+    else -> "Fund Transferred by ${t.fromName}"
+}
+
+@Composable
+fun StatementScreen(vm: WalletViewModel, me: User, nav: Nav) {
+    var q by remember { mutableStateOf("") }
+    val dayFmt = remember { SimpleDateFormat("EEE, MMM d", Locale.US) }
+    val timeFmt = remember { SimpleDateFormat("hh:mm a", Locale.US) }
+    val list = vm.db.txns
+        .filter { it.fromPhone == me.phone || (it.kind == Kind.WALLET && it.toRef == me.phone) }
+        .reversed()
+        .filter { q.isBlank() || title(it, me).contains(q, true) || it.id.contains(q, true) || it.purpose.contains(q, true) }
+    Column(Modifier.fillMaxSize()) {
+        TopBar("Statement", null) {
+            // placeholders for share / export, no action yet
+            AppIcon(R.drawable.ic_share, Modifier.padding(8.dp)); AppIcon(R.drawable.ic_export_excel, Modifier.padding(8.dp))
+        }
+        Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            BalanceCard(vm, me)
+            Field("Search Statement", q, { q = it })
+        }
+        if (list.isEmpty()) Text("No transactions yet.", color = Pal.Muted, modifier = Modifier.padding(16.dp))
+        LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            var lastDay = ""
+            items(list) { t ->
+                val day = dayFmt.format(Date(t.ts))
+                if (day != lastDay) { lastDay = day; Text(day.uppercase(), color = Pal.Muted, fontSize = 12.sp, modifier = Modifier.padding(top = 8.dp)) }
+                val debit = isDebit(t, me)
+                val after = if (t.fromPhone == me.phone) t.fromAfter else t.toAfter
+                Panel(onClick = { nav.push(Route.TxnDetail(t.id)) }) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        AppIcon(if (debit) R.drawable.ic_debit_arrow else R.drawable.ic_credit_arrow)
+                        Column(Modifier.weight(1f).padding(horizontal = 10.dp)) {
+                            Text(title(t, me), color = Pal.Ink, fontWeight = FontWeight.Medium)
+                            Text(timeFmt.format(Date(t.ts)), color = Pal.Muted, fontSize = 12.sp)
+                        }
+                        Text((if (debit) "-" else "+") + num(t.amount), color = if (debit) Pal.Red else Pal.Green, fontWeight = FontWeight.Bold)
+                    }
+                    Text(
+                        "BALANCE   " + if (vm.db.hideBalance) "XXXX.XX" else num(after),
+                        color = Pal.Muted, fontSize = 12.sp, modifier = Modifier.padding(top = 8.dp),
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun TxnDetailScreen(vm: WalletViewModel, id: String, nav: Nav) {
+    val t = vm.db.txns.firstOrNull { it.id == id }
+    val dateFmt = remember { SimpleDateFormat("yyyy-MM-dd hh:mm a", Locale.US) }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
+        TopBar("Statement", { nav.pop() })
+        if (t == null) { Text("Transaction not found.", color = Pal.Muted, modifier = Modifier.padding(16.dp)); return@Column }
+        Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Panel {
+                Text(
+                    if (t.kind == Kind.LOAD) "Load Money" else "Fund Transfer to ${t.toName}",
+                    color = Pal.Ink, fontWeight = FontWeight.Medium,
+                )
+                Text(dateFmt.format(Date(t.ts)), color = Pal.Muted, fontSize = 12.sp)
+                Text("COMPLETE", color = Pal.Green, fontSize = 12.sp, modifier = Modifier.padding(vertical = 6.dp))
+                HorizontalDivider(color = Pal.Line)
+                Kv("Channel", "App")
+                Kv("Status", "COMPLETE")
+                Kv("Transaction Code", t.id)
+                Kv("Amount (NPR)", num(t.amount))
+                Kv("Sender Name", t.fromName)
+                Kv("Sender Number", t.fromPhone)
+                if (t.kind == Kind.LOAD) Kv("Via", t.via) else {
+                    Kv("Receiver Name", t.toName)
+                    Kv(if (t.kind == Kind.WALLET) "Receiver Number" else "Account / Code", t.toRef)
+                    if (t.bank.isNotBlank()) Kv("Bank", t.bank)
+                    Kv("Purpose", t.purpose)
+                    Kv("Remarks", t.remarks)
+                }
+            }
+            GreenButton("Finish") { nav.pop() }
+        }
+    }
+}
+
+
+--- WalletApp/app/src/main/res/values/strings.xml ---
+
+<resources>
+    <!-- PLACEHOLDER NAME: change only this line to rename the app everywhere -->
+    <string name="app_name">eSewa</string>
+</resources>
+
+
+--- WalletApp/app/src/main/res/values/themes.xml ---
+
+<resources>
+    <style name="Theme.Wallet" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0F1519</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_admin.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_chevron_right.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_biometric.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_flash_off.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_txn_transfer.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_business_accounts.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_nid.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_filter.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_eye_open.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_speaker_request.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_edit_pencil.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_business_qr_request.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_offers.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_govt_payment.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_load_via_card.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_contact_us.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_nepse_tools.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_update.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_topup_data.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_gallery.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_sim_order.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_nav_more.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_offline_payment.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_export_pdf.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_investment.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_back.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_clear_circle.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_my_payments.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_nav_home.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_ntag_request.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_help_faq.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_education_fee.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_debit_arrow.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_search.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_mobile_tab.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_raise_issue.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_bell.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_khanepani.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_ntag_topup.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_data_voice_pack.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_insurance_health.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_my_information.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_share.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_bank_accounts.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_electricity.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_load_money.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_chatbot.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_internet_banking.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_schedule_payment.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_nav_qr.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_change_mpin.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_send_money.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_cash_points.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_request_money.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_card_international.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_devices.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_mero_share.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_more_circle.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_about_us.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_internet.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_close.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_unionpay.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_email_tab.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_escrow.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_bank_transfer.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_eye_hidden.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_card_domestic.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_intl_airlines.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_download.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_tariffs.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_atm_withdraw.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_export_excel.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_point.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_check_circle.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_history.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_nav_statement.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_transaction_limits.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_emi.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_credit_card.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_nav_support.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_airlines.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_plus.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_credit_arrow.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_flash_on.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_backspace.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_info.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_insurance_life.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_appearance.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_customer_support.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_wallet.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_notice.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_txn_paid.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_rewards.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_notifications.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_events.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_logout.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_cashpoint.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_logo.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_lm_entrance.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_become_merchant.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_easyloan.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_hotels.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_remittance.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_language.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_movies.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_bus_ticket.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_reward.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_get_support.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_mastercard.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_split_payment.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_contacts.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_create_customer.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_chevron_down.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_faq_bubble.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_verified.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_visa.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>
+
+
+--- WalletApp/app/src/main/res/drawable/ic_insurance_business.xml ---
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#8A9AA2" android:strokeWidth="1.5" android:pathData="M5,5h14v14h-14z" />
+</vector>

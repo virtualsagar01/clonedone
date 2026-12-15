@@ -1,0 +1,424 @@
+{
+  "user": {
+    "esewaId": "9841234567",
+    "name": "Sagar Adhikari",
+    "email": "sagar.adhikari@esewa-demo.np",
+    "kycStatus": "VERIFIED",
+    "tier": "Gold Verified",
+    "mpin": "1234",
+    "biometricEnabled": true,
+    "avatarInitials": "SA"
+  },
+  "balances": {
+    "available": 48750.5,
+    "lien": 1200,
+    "secondary": 0,
+    "rewardPoints": 1420,
+    "fonepoints": 685,
+    "savingsTotal": 15500,
+    "balanceVisible": true
+  },
+  "limits": {
+    "p2pPerTxn": 25000,
+    "p2pDailyMax": 100000,
+    "p2pDailyUsed": 4500,
+    "qrDailyMax": 100000,
+    "qrDailyUsed": 1850,
+    "offlinePerTxn": 5000
+  },
+  "preferences": {
+    "theme": "light",
+    "smsModeEnabled": false,
+    "offlinePayActivated": true,
+    "monthlyBudget": 45000
+  },
+  "linkedBanks": [
+    {
+      "id": "bnk_nabil",
+      "bankName": "Nabil Bank Ltd.",
+      "shortCode": "NABIL",
+      "accountNumberMasked": "0110 •••• •••• 4821",
+      "accountHolder": "Sagar Adhikari",
+      "verified": true,
+      "isDefault": true
+    },
+    {
+      "id": "bnk_global",
+      "bankName": "Global IME Bank Ltd.",
+      "shortCode": "GBIME",
+      "accountNumberMasked": "0780 •••• •••• 9134",
+      "accountHolder": "Sagar Adhikari",
+      "verified": true,
+      "isDefault": false
+    }
+  ],
+  "statements": [
+    {
+      "code": "0D9K4M2P",
+      "title": "Himalayan Java Coffee",
+      "subtitle": "Fonepay Dynamic QR · Durbar Marg",
+      "counterparty": "Himalayan Java Coffee Pvt. Ltd.",
+      "counterpartyId": "FP-409128",
+      "amount": 640,
+      "charge": 0,
+      "cashback": 32,
+      "type": "DEBIT",
+      "channel": "QR",
+      "status": "COMPLETE",
+      "pfmCategory": "Food & Dining",
+      "remarks": "Latte & Croissant",
+      "timestamp": "2026-12-13T16:19:19.876Z",
+      "balanceAfter": 48750.5
+    },
+    {
+      "code": "0D9J8Q1X",
+      "title": "Fund Load via Nabil Bank",
+      "subtitle": "Linked Bank Direct Debit",
+      "counterparty": "Nabil Bank Ltd. (4821)",
+      "counterpartyId": "NABIL-DD-882",
+      "amount": 15000,
+      "charge": 0,
+      "cashback": 0,
+      "type": "CREDIT",
+      "channel": "LOAD",
+      "status": "COMPLETE",
+      "pfmCategory": "Income & Loads",
+      "remarks": "Monthly wallet topup",
+      "timestamp": "2026-12-13T09:43:19.876Z",
+      "balanceAfter": 49358.5
+    },
+    {
+      "code": "0D9G2R7L",
+      "title": "NEA Electricity Bill",
+      "subtitle": "Ratnapark Counter · SC 012.04.881",
+      "counterparty": "Nepal Electricity Authority",
+      "counterpartyId": "NEA-225",
+      "amount": 2145,
+      "charge": 0,
+      "cashback": 0,
+      "type": "DEBIT",
+      "channel": "UTILITY",
+      "status": "COMPLETE",
+      "pfmCategory": "Utilities & Bills",
+      "remarks": "Magh electricity bill",
+      "timestamp": "2026-12-12T16:43:19.876Z",
+      "balanceAfter": 34358.5
+    },
+    {
+      "code": "0D9F5W3N",
+      "title": "Transfer to Aarav Shrestha",
+      "subtitle": "eSewa P2P · 9849001122",
+      "counterparty": "Aarav Shrestha",
+      "counterpartyId": "9849001122",
+      "amount": 4500,
+      "charge": 0,
+      "cashback": 0,
+      "type": "DEBIT",
+      "channel": "P2P",
+      "status": "COMPLETE",
+      "pfmCategory": "Transfers",
+      "remarks": "Trekking gear share",
+      "purpose": "Bill Share",
+      "timestamp": "2026-12-11T14:43:19.876Z",
+      "balanceAfter": 36503.5
+    },
+    {
+      "code": "0D9C1T8V",
+      "title": "Bhat-Bhateni Supermarket",
+      "subtitle": "eSewa QR · Maharajgunj",
+      "counterparty": "Bhat-Bhateni Super Store",
+      "counterpartyId": "ESW-BBSM-04",
+      "amount": 3280,
+      "charge": 0,
+      "cashback": 65,
+      "type": "DEBIT",
+      "channel": "QR",
+      "status": "COMPLETE",
+      "pfmCategory": "Shopping",
+      "remarks": "Weekly groceries",
+      "timestamp": "2026-12-10T14:43:19.876Z",
+      "balanceAfter": 41003.5
+    },
+    {
+      "code": "0D9A6Z9B",
+      "title": "WorldLink Fiber Renewal",
+      "subtitle": "200 Mbps Quarterly Plan",
+      "counterparty": "WorldLink Communications",
+      "counterpartyId": "WLINK-sagar99",
+      "amount": 4200,
+      "charge": 0,
+      "cashback": 100,
+      "type": "DEBIT",
+      "channel": "UTILITY",
+      "status": "COMPLETE",
+      "pfmCategory": "Utilities & Bills",
+      "remarks": "Home internet renewal",
+      "timestamp": "2026-12-08T14:43:19.876Z",
+      "balanceAfter": 44218.5
+    },
+    {
+      "code": "0D8X4K2C",
+      "title": "Buddha Air KTM → PKR",
+      "subtitle": "Flight U4-607 · PNR 8K4M2P",
+      "counterparty": "Buddha Air Pvt. Ltd.",
+      "counterpartyId": "U4-AIR-607",
+      "amount": 4850,
+      "charge": 0,
+      "cashback": 150,
+      "type": "DEBIT",
+      "channel": "TRAVEL",
+      "status": "COMPLETE",
+      "pfmCategory": "Transport & Travel",
+      "remarks": "Pokhara weekend flight",
+      "timestamp": "2026-12-05T20:43:19.876Z",
+      "balanceAfter": 48318.5
+    },
+    {
+      "code": "0D8U9H5D",
+      "title": "NTC Prepaid Topup",
+      "subtitle": "9841234567 · Bonus +2% pts",
+      "counterparty": "Nepal Telecom",
+      "counterpartyId": "9841234567",
+      "amount": 500,
+      "charge": 0,
+      "cashback": 10,
+      "type": "DEBIT",
+      "channel": "UTILITY",
+      "status": "COMPLETE",
+      "pfmCategory": "Utilities & Bills",
+      "remarks": "Mobile recharge",
+      "timestamp": "2026-12-03T18:43:19.877Z",
+      "balanceAfter": 53018.5
+    }
+  ],
+  "savedPayments": [
+    {
+      "id": "sav_1",
+      "label": "My NTC Mobile",
+      "serviceType": "TOPUP",
+      "identifier": "9841234567",
+      "meta": "Nepal Telecom",
+      "defaultAmount": 500
+    },
+    {
+      "id": "sav_2",
+      "label": "Home NEA Meter",
+      "serviceType": "NEA",
+      "identifier": "012.04.881",
+      "meta": "RATNAPARK (225) · Cons: 104921",
+      "defaultAmount": 2145
+    },
+    {
+      "id": "sav_3",
+      "label": "Aarav Shrestha",
+      "serviceType": "P2P",
+      "identifier": "9849001122",
+      "meta": "eSewa Verified",
+      "defaultAmount": 1000
+    },
+    {
+      "id": "sav_4",
+      "label": "Home WorldLink",
+      "serviceType": "ISP",
+      "identifier": "sagar_wlink99",
+      "meta": "WorldLink 200 Mbps",
+      "defaultAmount": 1450
+    }
+  ],
+  "favoriteQrs": [
+    {
+      "id": "fqr_1",
+      "merchantName": "Himalayan Java Coffee",
+      "merchantCode": "FP-409128",
+      "network": "FONEPAY",
+      "category": "Food & Dining",
+      "payload": "{\"network\":\"FONEPAY\",\"merchantName\":\"Himalayan Java Coffee\",\"merchantCode\":\"FP-409128\",\"location\":\"Durbar Marg, Kathmandu\",\"category\":\"Food & Dining\"}",
+      "lastPaidAmount": 640
+    },
+    {
+      "id": "fqr_2",
+      "merchantName": "Bhat-Bhateni Supermarket",
+      "merchantCode": "ESW-BBSM-04",
+      "network": "ESEWA",
+      "category": "Shopping",
+      "payload": "{\"network\":\"ESEWA\",\"merchantName\":\"Bhat-Bhateni Supermarket\",\"merchantCode\":\"ESW-BBSM-04\",\"location\":\"Maharajgunj, Kathmandu\",\"category\":\"Shopping\"}",
+      "lastPaidAmount": 3280
+    }
+  ],
+  "securedTransfers": [
+    {
+      "id": "sec_101",
+      "recipientName": "Sita Gurung",
+      "recipientId": "9803344556",
+      "amount": 1200,
+      "purpose": "Marketplace Purchase",
+      "remarks": "Handmade Pashmina scarf - release on delivery",
+      "status": "HELD_IN_ESCROW",
+      "createdAt": "2026-12-13T04:43:19.877Z",
+      "expiresAt": "2026-12-18T18:43:19.877Z"
+    }
+  ],
+  "moneyRequests": [
+    {
+      "id": "req_1",
+      "direction": "INCOMING",
+      "partyName": "Prakash Tamang",
+      "partyId": "9818765432",
+      "amount": 850,
+      "remarks": "Friday Thakali dinner split",
+      "status": "PENDING",
+      "createdAt": "2026-12-13T13:43:19.877Z"
+    },
+    {
+      "id": "req_2",
+      "direction": "OUTGOING",
+      "partyName": "Nisha Karki",
+      "partyId": "9851122334",
+      "amount": 1500,
+      "remarks": "Concert ticket share",
+      "status": "PENDING",
+      "createdAt": "2026-12-12T22:43:19.877Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not_1",
+      "title": "Cashback Credited: NPR 32.00",
+      "body": "You earned 5% Fonepay cashback on your payment to Himalayan Java Coffee.",
+      "category": "PROMO",
+      "read": false,
+      "createdAt": "2026-12-13T16:19:19.877Z"
+    },
+    {
+      "id": "not_2",
+      "title": "Secured Transfer Held in Lien",
+      "body": "NPR 1,200.00 for Sita Gurung is protected in escrow until you confirm delivery.",
+      "category": "SECURITY",
+      "read": false,
+      "createdAt": "2026-12-13T04:43:19.877Z"
+    },
+    {
+      "id": "not_3",
+      "title": "Prakash Tamang requested NPR 850",
+      "body": "Tap Send Money → Requests to review and settle your dinner split.",
+      "category": "TRANSACTION",
+      "read": true,
+      "createdAt": "2026-12-13T13:43:19.877Z"
+    }
+  ],
+  "savingsGoals": [
+    {
+      "id": "sav_goal_1",
+      "name": "Mustang Ride Fund (SAYP)",
+      "planType": "SAYP_RECURRING",
+      "interestRate": 7.5,
+      "currentAmount": 15500,
+      "targetAmount": 35000,
+      "monthlyInstallment": 2500,
+      "nextDebitDate": "2026-12-25"
+    }
+  ],
+  "loans": [
+    {
+      "id": "loan_1",
+      "productName": "eSewa Quick Credit",
+      "partnerBank": "Nabil FinHub",
+      "principal": 10000,
+      "outstanding": 6850,
+      "interestRate": 13.5,
+      "tenureMonths": 6,
+      "monthlyEmi": 1730,
+      "nextDueDate": "2026-12-22",
+      "status": "ACTIVE"
+    }
+  ],
+  "friends": [
+    {
+      "id": "fr_1",
+      "name": "Aarav Shrestha",
+      "esewaId": "9849001122",
+      "initials": "AS"
+    },
+    {
+      "id": "fr_2",
+      "name": "Prakash Tamang",
+      "esewaId": "9818765432",
+      "initials": "PT"
+    },
+    {
+      "id": "fr_3",
+      "name": "Nisha Karki",
+      "esewaId": "9851122334",
+      "initials": "NK"
+    },
+    {
+      "id": "fr_4",
+      "name": "Sita Gurung",
+      "esewaId": "9803344556",
+      "initials": "SG"
+    },
+    {
+      "id": "fr_5",
+      "name": "Bikash Thapa",
+      "esewaId": "9860445566",
+      "initials": "BT"
+    }
+  ],
+  "splitBills": [
+    {
+      "id": "spl_1",
+      "title": "Thamel Friday Dinner",
+      "totalAmount": 2550,
+      "paidBy": "Prakash Tamang",
+      "perPerson": 850,
+      "participants": [
+        {
+          "name": "Prakash Tamang",
+          "esewaId": "9818765432",
+          "settled": true
+        },
+        {
+          "name": "Sagar Adhikari",
+          "esewaId": "9841234567",
+          "settled": false
+        },
+        {
+          "name": "Aarav Shrestha",
+          "esewaId": "9849001122",
+          "settled": true
+        }
+      ],
+      "createdAt": "2026-12-13T13:43:19.877Z"
+    }
+  ],
+  "supportTickets": [
+    {
+      "id": "TKT-9042",
+      "subject": "Cashback reflection on airline booking",
+      "category": "Cashback & Rewards",
+      "txnCode": "0D8X4K2C",
+      "description": "Confirming when promo cashback points apply for U4-607.",
+      "status": "RESOLVED",
+      "createdAt": "2026-12-07T02:43:19.877Z",
+      "resolutionNote": "NPR 150.00 cashback and 48 reward points were credited automatically."
+    }
+  ],
+  "pfmEntries": [
+    {
+      "id": "pfm_1",
+      "title": "Freelance UI Consultation (Cash)",
+      "amount": 8500,
+      "type": "INCOME",
+      "category": "Income & Loads",
+      "timestamp": "2026-12-11T18:43:19.877Z"
+    },
+    {
+      "id": "pfm_2",
+      "title": "Local Microbus & Taxi",
+      "amount": 420,
+      "type": "EXPENSE",
+      "category": "Transport & Travel",
+      "timestamp": "2026-12-13T00:43:19.877Z"
+    }
+  ]
+}

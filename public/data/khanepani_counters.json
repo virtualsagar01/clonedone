@@ -1,0 +1,2627 @@
+[
+  {
+    "type" : "esewa_watermark",
+    "value" : "471:NP-ES-TOPGACHHIK",
+    "name" : "508-Topgachhi khanepani, Jhapa",
+    "productCode" : "NP-ES-TOPGACHHIK"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "511:NP-ES-TOPGACHHIU",
+    "name" : "604-Topgachhi Khanepani  Skim 1",
+    "productCode" : "NP-ES-TOPGACHHIU"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "61:NP-ES-AABUKHAIRENI",
+    "name" : "Aabu Khaireni khanepani",
+    "productCode" : "NP-ES-AABUKHAIRENI"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "246:NP-ES-AADARSHAKP",
+    "name" : "Aadarsha Khanepani",
+    "productCode" : "NP-ES-AADARSHAKP"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "222:NP-ES-AALAPOT",
+    "name" : "Aalapot Khanepani",
+    "productCode" : "NP-ES-AALAPOT"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "26:NP-ES-ADARSHA",
+    "name" : "Adarsha Nagar Khanepani",
+    "productCode" : "NP-ES-ADARSHA"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "369:NP-ES-ADHERIKHOLA",
+    "name" : "Adherikhola Khanepani",
+    "productCode" : "NP-ES-ADHERIKHOLA"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "91:NP-ES-AMARAPURI",
+    "name" : "Amarapuri Khanepani",
+    "productCode" : "NP-ES-AMARAPURI"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "285:NP-ES-AMLEKHGUNJ",
+    "name" : "Amlekhgunj Khanepani",
+    "productCode" : "NP-ES-AMLEKHGUNJ"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "199:NP-ES-SHUKRANAGARAMRIT",
+    "name" : "Amrit khanepani",
+    "productCode" : "NP-ES-SHUKRANAGARAMRIT"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "487:NP-ES-AMRITPANIK",
+    "name" : "Amritpani Khanepani, Chitwan",
+    "productCode" : "NP-ES-AMRITPANIK"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "253:NP-ES-AMRITPUR",
+    "name" : "Amritpur Khanepani",
+    "productCode" : "NP-ES-AMRITPUR"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "40:ANANDABAN1",
+    "name" : "Anandaban Shankarnagar Khanepani",
+    "productCode" : "ANANDABAN1"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "345:NP-ES-ANGARESHWOR",
+    "name" : "Angareshwor Khanepani",
+    "productCode" : "NP-ES-ANGARESHWOR"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "346:NP-ES-AGRA",
+    "name" : "Argha Gramin Khanepani ",
+    "productCode" : "NP-ES-AGRA"
+  },
+  {
+    "type" : "esewa_watermark",
+    "value" : "103:NP-ES-ARUNGKHOLA",
+    "name" : "Arungkhola khanepani",
+    "productCode" : "NP-ES-ARUNGKHOLA"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-ASHWARA",
+    "value" : "504:NP-ES-ASHWARA",
+    "name" : "Ashwara Khanepani, Dang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-ATTARIYA",
+    "value" : "50:NP-ES-ATTARIYA",
+    "name" : "Attariya Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BADDHICHAUR",
+    "value" : "282:NP-ES-BADDHICHAUR",
+    "name" : "Baddichaur Sahalagani Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BADERA",
+    "value" : "254:NP-ES-BADERA",
+    "name" : "Badera Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BAGCHAURKP",
+    "value" : "456:NP-ES-BAGCHAURKP",
+    "name" : "Bagchaur Khanepani, Salyan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BAGLUNG",
+    "value" : "67:NP-ES-BAGLUNG",
+    "name" : "Baglung khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BAHUNDANGI",
+    "value" : "450:NP-ES-BAHUNDANGI",
+    "name" : "Bahundangi Siddhikhola Khanepani, Jhapa"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BAIJANATH",
+    "value" : "326:NP-ES-BAIJANATH",
+    "name" : "Baijanath Suda Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BAITADIKP",
+    "value" : "238:NP-ES-BAITADIKP",
+    "name" : "Baitadi Nagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BAKULGHAT",
+    "value" : "382:NP-ES-BAKULGHAT",
+    "name" : "Bakulghat Gajedi Bazar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BALAMBU",
+    "value" : "374:NP-ES-BALAMBU",
+    "name" : "Balambu 7,8,9 Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "BALKOTKHANEPANI",
+    "value" : "10:BALKOTKHANEPANI",
+    "name" : "Balkot Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BANBEHADA",
+    "value" : "481:NP-ES-BANBEHADA",
+    "name" : "Banbehada Khanepani, Kailali"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BANDIPUR",
+    "value" : "116:NP-ES-BANDIPUR",
+    "name" : "Bandipur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GAJEDA2",
+    "value" : "112:NP-ES-GAJEDA2",
+    "name" : "Banganga and Gajehada bhupu sainik khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "BANGANGA",
+    "value" : "15:BANGANGA",
+    "name" : "Banganga Khanepani Nandanagar"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BANGESIMAL",
+    "value" : "476:NP-ES-BANGESIMAL",
+    "name" : "Bangesimal Khanepani, Tanahun"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BANIYANI",
+    "value" : "400:NP-ES-BANIYANI",
+    "name" : "Baniyani Khanepani , Jhapa"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BANSGADHIKP",
+    "value" : "431:NP-ES-BANSGADHIKP",
+    "name" : "Bansgadhi Khanepani, Bardiya"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BANSKO",
+    "value" : "474:NP-ES-BANSKO",
+    "name" : "Bansko khanepani, Makawanpur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BARAHACHHETRA",
+    "value" : "208:NP-ES-BARAHACHHETRA",
+    "name" : "Baraha Chhetra khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "BARDAGHAT",
+    "value" : "25:BARDAGHAT",
+    "name" : "Bardaghat Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BARDIBASKP",
+    "value" : "150:NP-ES-BARDIBASKP",
+    "name" : "Bardibas Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BARGADUWA",
+    "value" : "220:NP-ES-BARGADUWA",
+    "name" : "Bargaduwa Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BARTUNG",
+    "value" : "410:NP-ES-BARTUNG",
+    "name" : "Bartung Khanepani, Tansen"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BASAHA",
+    "value" : "181:NP-ES-BASAHA",
+    "name" : "Basaha Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BASANTAPUR",
+    "value" : "377:NP-ES-BASANTAPUR",
+    "name" : "Basantapur khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BASKOTA",
+    "value" : "332:NP-ES-BASKOTA",
+    "name" : "Baskota Khanepani "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BAYARBAN",
+    "value" : "477:NP-ES-BAYARBAN",
+    "name" : "Bayarban Khanepani,  Morang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BAYARGHARI",
+    "value" : "337:NP-ES-BAYARGHARI",
+    "name" : "Bayarghari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BELAHANI",
+    "value" : "202:NP-ES-BELAHANI",
+    "name" : "Belahani Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BELBARI",
+    "value" : "68:NP-ES-BELBARI",
+    "name" : "Belbari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "BELCHAUTARA",
+    "value" : "13:BELCHAUTARA",
+    "name" : "Belchautara Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BELGHARI",
+    "value" : "470:NP-ES-BELGHARI",
+    "name" : "Belghari Khanepani,Surkhet"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BELHI",
+    "value" : "283:NP-ES-BELHI",
+    "name" : "Belhi Khanepani Hansapur, Dhanusa"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BELJHUNDI",
+    "value" : "372:NP-ES-BELJHUNDI",
+    "name" : "Beljhundi Khanepani "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BENI",
+    "value" : "64:NP-ES-BENI",
+    "name" : "Beni Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BENIGHAT",
+    "value" : "502:NP-ES-BENIGHAT",
+    "name" : "Benighat Rorang Khanepani, Dhading"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BESISAHAR",
+    "value" : "180:NP-ES-BESISAHAR",
+    "name" : "Besisahar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "BHADGAUN",
+    "value" : "37:BHADGAUN",
+    "name" : "Bhadgaun Karadi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHAGATPUR",
+    "value" : "325:NP-ES-BHAGATPUR",
+    "name" : "Bhagatpur Nimbukheda Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHAJANI1",
+    "value" : "453:NP-ES-BHAJANI1",
+    "name" : "Bhajani Khanepani, Kailali"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHALUBANG",
+    "value" : "102:NP-ES-BHALUBANG",
+    "name" : "Bhalubang Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NS-ES-BHALUHI",
+    "value" : "156:NS-ES-BHALUHI",
+    "name" : "Bhaluhi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHANDARA",
+    "value" : "379:NP-ES-BHANDARA",
+    "name" : "Bhandara Shikharbasti Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHANSAR",
+    "value" : "177:NP-ES-BHANSAR",
+    "name" : "Bhansar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHARATPURBOARD",
+    "value" : "58:NP-ES-BHARATPURBOARD",
+    "name" : "Bharatpur Khanepani - Chitwan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHARATPUR",
+    "value" : "51:NP-ES-BHARATPUR",
+    "name" : "Bharatpur Khanepani - Dang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHAROL",
+    "value" : "175:NP-ES-BHAROL",
+    "name" : "Bharol khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHASTIPUR",
+    "value" : "279:NP-ES-BHASTIPUR",
+    "name" : "Bhastipur Khanepani, Balambu"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHATEDHIKUR",
+    "value" : "322:NP-ES-BHATEDHIKUR",
+    "name" : "Bhate Dhikur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHAWANIHI",
+    "value" : "486:NP-ES-BHAWANIHI",
+    "name" : "Bhawani-Himadevi Khanepani, Jhapa"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHIMAD",
+    "value" : "309:NP-ES-BHIMAD",
+    "name" : "Bhimad Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHORLETAR",
+    "value" : "443:NP-ES-BHORLETAR",
+    "name" : "Bhorletar Khanepani, Lamjung"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHOTEWODAR",
+    "value" : "499:NP-ES-BHOTEWODAR",
+    "name" : "Bhotewodar Tardi Khola Khanepani, Lamjung"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BHURIGAUN",
+    "value" : "234:NP-ES-BHURIGAUN",
+    "name" : "Bhurigaun Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BIDUR-KP",
+    "value" : "343:NP-ES-BIDUR-KP",
+    "name" : "Bidur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BIJAYANAGAR",
+    "value" : "284:NP-ES-BIJAYANAGAR",
+    "name" : "Bijayanagar Khanepani, Chitwan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BINDABASINI",
+    "value" : "235:NP-ES-BINDABASINI",
+    "name" : "Bindabasini Brihat Lift Khanepani "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BINDABASINI-KP",
+    "value" : "356:NP-ES-BINDABASINI-KP",
+    "name" : "Bindabasini Mahankal Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BIRATNAGARKHP",
+    "value" : "166:NP-ES-BIRATNAGARKHP",
+    "name" : "Biratnagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BIRENDRANAGAR",
+    "value" : "60:NP-ES-BIRENDRANAGAR",
+    "name" : "Birendranagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BIRENDRANAGARPAI",
+    "value" : "467:NP-ES-BIRENDRANAGARPAI",
+    "name" : "Birendranagar Khanepani, Patihani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BIRTAMOD",
+    "value" : "124:NP-ES-BIRTAMOD",
+    "name" : "Birtamod Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BISHALTAR",
+    "value" : "442:NP-ES-BISHALTAR",
+    "name" : "Bishaltar Khanepani, Nawalparasi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BISHNUDOL",
+    "value" : "123:NP-ES-BISHNUDOL",
+    "name" : "BISHNUDOL Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BOJEPANI",
+    "value" : "376:NP-ES-BOJEPANI",
+    "name" : "Bojhepani Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BARHAMBABA",
+    "value" : "498:NP-ES-BARHAMBABA",
+    "name" : "Brahmababa Khanepani, Rupandehi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BRIHAT",
+    "value" : "74:NP-ES-BRIHAT",
+    "name" : "Brihat Bijuwar Khanepani - Pyuthan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BRIHATKP",
+    "value" : "269:NP-ES-BRIHATKP",
+    "name" : "Brihat Khanepani Bagmati-1, Sarlahi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PIKHEL",
+    "value" : "428:NP-ES-PIKHEL",
+    "name" : "Brihat Pikhel Khanepani, Bhaktapur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BUDDHANAGAR",
+    "value" : "250:NP-ES-BUDDHANAGAR",
+    "name" : "Buddhanagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BUDDHANAGAR2",
+    "value" : "522:NP-ES-BUDDHANAGAR2",
+    "name" : "Buddhanagar Khanepani, Rupandehi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "BUDHABARE",
+    "value" : "12:BUDHABARE",
+    "name" : "Budhabare Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHAINPUR",
+    "value" : "399:NP-ES-CHAINPUR",
+    "name" : "Chainpur Khanepani (Kusum Khola)"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHAINPURSA",
+    "value" : "468:NP-ES-CHAINPURSA",
+    "name" : "Chainpur Sahari Khanepani, Bajhang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHAINPURSIDDH",
+    "value" : "469:NP-ES-CHAINPURSIDDH",
+    "name" : "Chainpur-Siddhipur Khanepani, Chitwan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHANDRAGADI-KP",
+    "value" : "333:NP-ES-CHANDRAGADI-KP",
+    "name" : "Chandragadi (Dosro) Khanepani "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHREECHANDRA-KP",
+    "value" : "96:NP-ES-SHREECHANDRA-KP",
+    "name" : "Chandragadi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHANDRAGIRI-KP",
+    "value" : "422:NP-ES-CHANDRAGIRI-KP",
+    "name" : "Chandragiri Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHANDRANIGAHPURKP",
+    "value" : "248:NP-ES-CHANDRANIGAHPURKP",
+    "name" : "Chandranigahpur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHANDRAUTA",
+    "value" : "394:NP-ES-CHANDRAUTA",
+    "name" : "Chandrauta Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHANGATHALI",
+    "value" : "259:NP-ES-CHANGATHALI",
+    "name" : "Changathali Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHARALI",
+    "value" : "78:NP-ES-CHARALI",
+    "name" : "Charali Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHARANGE",
+    "value" : "207:NP-ES-CHARANGE",
+    "name" : "Charange Bhumigat Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHARGAUN",
+    "value" : "411:NP-ES-CHARGAUN",
+    "name" : "Chargaun Khanepani, Khairahani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHARIKOT",
+    "value" : "513:NP-ES-CHARIKOT",
+    "name" : "Charikot Khanepani, Dolakha"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHASIDOL",
+    "value" : "327:NP-ES-CHASIDOL",
+    "name" : "Chasidol Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHAUMALA",
+    "value" : "384:NP-ES-CHAUMALA",
+    "name" : "Chaumala(Rajipur khurkhuriya) Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BIJAYSWARI",
+    "value" : "251:NP-ES-BIJAYSWARI",
+    "name" : "Chaurjahari Sukkha khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHEPEKHOLA",
+    "value" : "197:NP-ES-CHEPEKHOLA",
+    "name" : "Chepekhola khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHHAPANAHALA",
+    "value" : "226:NP-ES-CHHAPANAHALA",
+    "name" : "Chhapanahala Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHHINCHU",
+    "value" : "241:NP-ES-CHHINCHU",
+    "name" : "Chhinchu Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHILLIMAGDHI",
+    "value" : "418:NP-ES-CHILLIMAGDHI",
+    "name" : "Chillimagdhi Khanepani, Jhapa"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHISAPANI",
+    "value" : "211:NP-ES-CHISAPANI",
+    "name" : "Chisapani Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHUNDEVI",
+    "value" : "143:NP-ES-CHUNDEVI",
+    "name" : "Chundevi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-CHUNIKHEL",
+    "value" : "221:NP-ES-CHUNIKHEL",
+    "name" : "Chunikhel Tupek Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "DADIKOT",
+    "value" : "14:DADIKOT",
+    "name" : "Dadhikot Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DAHACHAUR",
+    "value" : "195:NP-ES-DAHACHAUR",
+    "name" : "Dahachaur Alaichibari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DAMAKK",
+    "value" : "118:NP-ES-DAMAKK",
+    "name" : "Damak Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "eSewa_damauli",
+    "value" : "6:eSewa_damauli",
+    "name" : "Damauli Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DANAPUR",
+    "value" : "479:NP-ES-DANAPUR",
+    "name" : "Danapur Khanepani, Rupandehi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DANCHHI",
+    "value" : "230:NP-ES-DANCHHI",
+    "name" : "Danchhi Bhadrabas Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DAUNNE",
+    "value" : "472:NP-ES-DAUNNE",
+    "name" : "Daunne Devi Khanepani, Bardaghat"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DEUMAIKP",
+    "value" : "503:NP-ES-DEUMAIKP",
+    "name" : "Deumai Khanepani, Illam"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DUURALI",
+    "value" : "184:NP-ES-DUURALI",
+    "name" : "Deurali Hupsekot Sahari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DEURALI",
+    "value" : "405:NP-ES-DEURALI",
+    "name" : "Deurali Khanepani, Sunsari"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DEVCHULI",
+    "value" : "192:NP-ES-DEVCHULI",
+    "name" : "Devchuli  khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DEVCHULIKA",
+    "value" : "466:NP-ES-DEVCHULIKA",
+    "name" : "Devchuli Khanepani (Ka),Nawalparashi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DEVDAHA1",
+    "value" : "111:NP-ES-DEVDAHA1",
+    "name" : "Devdaha Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DEVGHAT",
+    "value" : "415:NP-ES-DEVGHAT",
+    "name" : "Devghat Khanepani, Tanahu"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DEVGHAT4",
+    "value" : "424:NP-ES-DEVGHAT4",
+    "name" : "Devghat-4 khanepani, Dundabari"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DEVSIDDHA",
+    "value" : "89:NP-ES-DEVSIDDHA",
+    "name" : "Devsiddha khanepani Devinagar, Butwal"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DHAKERI",
+    "value" : "260:NP-ES-DHAKERI",
+    "name" : "Dhakeri Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DHALKEBAR",
+    "value" : "506:NP-ES-DHALKEBAR",
+    "name" : "Dhalkebar Khanepani, Dhanusha"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DHAMLIKUWA",
+    "value" : "287:NP-ES-DHAMLIKUWA",
+    "name" : "Dhamilikuwa Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DHANAURI",
+    "value" : "237:NP-ES-DHANAURI",
+    "name" : "Dhanauri Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DHANKUTAKP",
+    "value" : "188:NP-ES-DHANKUTAKP",
+    "name" : "Dhankuta Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DHARANMGMTBOARD",
+    "value" : "509:NP-ES-DHARANMGMTBOARD",
+    "name" : "Dharan Khanepani Bebasthapan Board."
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DHAUKHANI",
+    "value" : "421:NP-ES-DHAUKHANI",
+    "name" : "Dhaukhani Grihkot Lifting Khanepani, Syangja"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DHOBIDHUNGA",
+    "value" : "330:NP-ES-DHOBIDHUNGA",
+    "name" : "Dhobidhunga Tallo Bhangal Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DHULABARI",
+    "value" : "43:NP-ES-DHULABARI",
+    "name" : "Dhulabari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "BHANSI",
+    "value" : "21:BHANSI",
+    "name" : "Dhulikhel Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DIBYAPURI",
+    "value" : "113:NP-ES-DIBYAPURI",
+    "name" : "Dibyapuri Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DIPAYAL",
+    "value" : "508:NP-ES-DIPAYAL",
+    "name" : "Dipayal khanepani, Pipalla"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DOLESHWOR",
+    "value" : "521:NP-ES-DOLESHWOR",
+    "name" : "Doleshwor Mahadev khanepani, Bhaktapur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DUDHARAKSHYA",
+    "value" : "493:NP-ES-DUDHARAKSHYA",
+    "name" : "Dudharakshya Devisthan Khanepani, Rupandehi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DUDRAKCHYA",
+    "value" : "159:NP-ES-DUDRAKCHYA",
+    "name" : "Dudrakshya Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DUHABI",
+    "value" : "138:NP-ES-DUHABI",
+    "name" : "Duhabi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DUIBASTI",
+    "value" : "167:NP-ES-DUIBASTI",
+    "name" : "Duibasti Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DULEGAUNDA",
+    "value" : "144:NP-ES-DULEGAUNDA",
+    "name" : "Dulegaunda Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DUMARWANA",
+    "value" : "233:NP-ES-DUMARWANA",
+    "name" : "Dumarwana Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DUMSEKH",
+    "value" : "213:NP-ES-DUMSEKH",
+    "name" : "DUMSE KHANEPANI TATHA SARSAFAI UPABHOKTA SAMITI"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DURGANAGAR",
+    "value" : "473:NP-ES-DURGANAGAR",
+    "name" : "Durganagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-FIKKAL",
+    "value" : "98:NP-ES-FIKKAL",
+    "name" : "Fikkal Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GACHHEPANI",
+    "value" : "363:NP-ES-GACHHEPANI",
+    "name" : "Gachhepani Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GADHAWA",
+    "value" : "427:NP-ES-GADHAWA",
+    "name" : "Gadhawa Khanepani, Dang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GAGALPHEDI",
+    "value" : "329:NP-ES-GAGALPHEDI",
+    "name" : "Gagalphedi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "GAIDAKOT",
+    "value" : "46:GAIDAKOT",
+    "name" : "Gaindakot Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BAKALGADH",
+    "value" : "223:NP-ES-BAKALGADH",
+    "name" : "Gajedi 2 Bakalghad Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GAJEDA",
+    "value" : "94:NP-ES-GAJEDA",
+    "name" : "Gajehada Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GAJURI",
+    "value" : "256:NP-ES-GAJURI",
+    "name" : "Gajuri Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GARUDAKP",
+    "value" : "227:NP-ES-GARUDAKP",
+    "name" : "Garuda Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GAUADAHA",
+    "value" : "81:NP-ES-GAUADAHA",
+    "name" : "Gauradaha Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GAURISHANKAR-KP",
+    "value" : "439:NP-ES-GAURISHANKAR-KP",
+    "name" : "Gaurishankar Khanepani, Bhadrapur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GETA",
+    "value" : "507:NP-ES-GETA",
+    "name" : "Geta-7 Khanepani, Kailali"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "GHARI",
+    "value" : "39:GHARI",
+    "name" : "Ghari Talbesi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GHORAHI",
+    "value" : "72:NP-ES-GHORAHI",
+    "name" : "Ghorahi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GODAWARIKP",
+    "value" : "236:NP-ES-GODAWARIKP",
+    "name" : "Godawari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GODAWARIK",
+    "value" : "349:NP-ES-GODAWARIK",
+    "name" : "Godawari Khanepani, Kailali"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GODAWARI123",
+    "value" : "389:NP-ES-GODAWARI123",
+    "name" : "Godawari123 Khanepani "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GOLGHAT",
+    "value" : "429:NP-ES-GOLGHAT",
+    "name" : "Golaghat Khanepani, Chitwan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GHOLDHAP",
+    "value" : "454:NP-ES-GHOLDHAP",
+    "name" : "Goldhap Khanepani, Jhapa"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GOLDHUNGAKHANEPANI",
+    "value" : "480:NP-ES-GOLDHUNGAKHANEPANI",
+    "name" : "Goldhunga Khanepani, Kathmandu"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GOTHATAR",
+    "value" : "71:NP-ES-GOTHATAR",
+    "name" : "Gothatar Bhaimal Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GULARIYADO",
+    "value" : "240:NP-ES-GULARIYADO",
+    "name" : "Gulariya Doshro Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GULARIYA",
+    "value" : "228:NP-ES-GULARIYA",
+    "name" : "Gulariya Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GUMIDOSHRO",
+    "value" : "245:NP-ES-GUMIDOSHRO",
+    "name" : "Gumi Doshro Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GUMI",
+    "value" : "194:NP-ES-GUMI",
+    "name" : "Gumi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GUNDU",
+    "value" : "114:NP-ES-GUNDU",
+    "name" : "Gundu Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GUNJANAGAR",
+    "value" : "66:NP-ES-GUNJANAGAR",
+    "name" : "Gunjanagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GWARKHOLA",
+    "value" : "519:NP-ES-GWARKHOLA",
+    "name" : "Gwarkhola Khanepani, Dang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-HALAWAR",
+    "value" : "408:NP-ES-HALAWAR",
+    "name" : "Halawar Khanepani, Tulshipur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-HAPURE",
+    "value" : "448:NP-ES-HAPURE",
+    "name" : "Hapure Purandhara Khanepani, Babai Dang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-HARIDWAR",
+    "value" : "310:NP-ES-HARIDWAR",
+    "name" : "Haridwar Ghanibagiya Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-HARIPUR",
+    "value" : "517:NP-ES-HARIPUR ",
+    "name" : "Haripur Khanepani, Sarlahi "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-HARIWAN",
+    "value" : "417:NP-ES-HARIWAN",
+    "name" : "Hariwon Khanepani, Sarlahi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-HILE",
+    "value" : "191:NP-ES-HILE",
+    "name" : "Hile khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-ICHANGU",
+    "value" : "196:NP-ES-ICHANGU",
+    "name" : "Ichangu Narayan Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-ILAMKHANEPANI",
+    "value" : "106:NP-ES-ILAMKHANEPANI",
+    "name" : "Illam Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-IMILIYA",
+    "value" : "488:NP-ES-IMILIYA",
+    "name" : "Imiliya Khanepani, Kapilvastu"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-INARUWA-KP",
+    "value" : "292:NP-ES-INARUWA-KP",
+    "name" : "Inaruwa Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "eSewa_indrapur",
+    "value" : "5:eSewa_indrapur",
+    "name" : "Indrapur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-INDRAYANI",
+    "value" : "217:NP-ES-INDRAYANI",
+    "name" : "Indrayani Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-ISHWORPUR",
+    "value" : "77:NP-ES-ISHWORPUR",
+    "name" : "Ishworpur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JAGATPURKER",
+    "value" : "485:NP-ES-JAGATPURKER",
+    "name" : "Jagatpur Kerunga Khanepani, Chitwan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JAHEDA",
+    "value" : "359:NP-ES-JAHEDA",
+    "name" : "Jahada-Manhari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JAJARKOTS",
+    "value" : "512:NP-ES-JAJARKOTS",
+    "name" : "Jajarkot Khalanga Sahalagani Khanepani, Jajarkot"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JALTHAL",
+    "value" : "331:NP-ES-JALTHAL",
+    "name" : "Jalthal Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JALUKEK",
+    "value" : "90:NP-ES-JALUKEK",
+    "name" : "Jaluke Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JALUKINI",
+    "value" : "313:NP-ES-JALUKINI",
+    "name" : "Jalukini-Takura Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JAMUNGACCHI",
+    "value" : "510:NP-ES-JAMUNGACCHI",
+    "name" : "Jamungachhi Khanepani, Morang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NS-ES-JANSEWA",
+    "value" : "157:NS-ES-JANSEWA",
+    "name" : "Jansewa Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JANTEKP",
+    "value" : "239:NP-ES-JANTEKP",
+    "name" : "Jante Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JHALARI",
+    "value" : "324:NP-ES-JHALARI",
+    "name" : "Jhalari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JHIMJHIMIYA",
+    "value" : "491:NP-ES-JHIMJHIMIYA",
+    "name" : "Jhimjhimiya Phulbari Khanepani, Rupandehi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JHORAHAT",
+    "value" : "183:NP-ES-JHORAHAT",
+    "name" : "Jhorahat Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JHUMKA-KP",
+    "value" : "435:NP-ES-JHUMKA-KP",
+    "name" : "Jhumka Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JIMMADADA",
+    "value" : "200:NP-ES-JIMMADADA",
+    "name" : "Jimma dada khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JUGALKP",
+    "value" : "278:NP-ES-JUGALKP",
+    "name" : "Jugal Thalkharka Holche Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JURPANIYA",
+    "value" : "354:NP-ES-JURPANIYA",
+    "name" : "Jurpaniya Mainatara khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "jutpani_water",
+    "value" : "11:jutpani_water",
+    "name" : "Jutpani Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-JWALAMUKHIKP",
+    "value" : "514:NP-ES-JWALAMUKHIKP",
+    "name" : "Jwalamukhi Khanepani, Dhading"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KAHAU",
+    "value" : "321:NP-ES-KAHAU",
+    "name" : "Kahun Dharahara Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KAKARVITTA",
+    "value" : "334:NP-ES-KAKARVITTA",
+    "name" : "Kakarvitta Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KALIKA-KP",
+    "value" : "365:NP-ES-KALIKA-KP",
+    "name" : "Kalika Khanepani "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KALYANPUR",
+    "value" : "357:NP-ES-KALYANPUR",
+    "name" : "Kalyanpur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KAPASETAR",
+    "value" : "495:NP-ES-KAPASETAR",
+    "name" : "Kapasetar Khanepani Tatha Sarsafai Upabhokta Samiti"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KARA",
+    "value" : "87:NP-ES-KARA",
+    "name" : "Karahiya Khanepani-Bhalwari"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KARAHIYA",
+    "value" : "34:NP-ES-KARAHIYA",
+    "name" : "Karahiya Makrahar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KARMAIYA",
+    "value" : "409:NP-ES-KARMAIYA",
+    "name" : "Karmaiya Khanepani, Sarlahi "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KARNEKHOLA",
+    "value" : "484:NP-ES-KARNEKHOLA",
+    "name" : "Karnekhola Khanepani, Gorkha"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KATAHARI",
+    "value" : "146:NP-ES-KATAHARI",
+    "name" : "Katahari khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KATAHARIKP",
+    "value" : "262:NP-ES-KATAHARIKP",
+    "name" : "Katari Bajar Naya Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KATHAR",
+    "value" : "464:NP-ES-KATHAR",
+    "name" : "Kathar Khanepani ,Chitwan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KATUNJE",
+    "value" : "76:NP-ES-KATUNJE",
+    "name" : "Katunje Ghattkhola Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SUBARNESHWOR",
+    "value" : "152:NP-ES-SUBARNESHWOR",
+    "name" : "Katunje Subarneshowr Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "KAWASHOTI",
+    "value" : "19:KAWASHOTI",
+    "name" : "Kawasoti Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KAWASOTI17",
+    "value" : "463:NP-ES-KAWASOTI17",
+    "name" : "Kawasoti-17 Khanepani , Nawalparasi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KERWANIKP",
+    "value" : "224:NP-ES-KERWANIKP",
+    "name" : "Kerwani khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "khandbari_water",
+    "value" : "20:khandbari_water",
+    "name" : "Khaandbaari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KHADKAGAUN",
+    "value" : "271:NP-ES-KHADKAGAUN",
+    "name" : "Khadka Gaun Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KHAIRENIK",
+    "value" : "501:NP-ES-KHAIRENIK",
+    "name" : "Khaireni Khanepani, Sunsari"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KHAIRENITAR",
+    "value" : "62:NP-ES-KHAIRENITAR",
+    "name" : "Khairenitar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "KHAJURA",
+    "value" : "44:KHAJURA",
+    "name" : "Khajura Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KHALANGA",
+    "value" : "140:NP-ES-KHALANGA",
+    "name" : "Khalanga Sitalpati Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DADElDHURA",
+    "value" : "381:NP-ES-DADElDHURA",
+    "name" : "Khalanga,Dadeldhura Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KHANIKHOLA",
+    "value" : "407:NP-ES-KHANIKHOLA",
+    "name" : "Khanikhola Khanepani, Dhading\r\n"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KRISHNANAGAR",
+    "value" : "426:NP-ES-KRISHNANAGAR",
+    "name" : "Kisannagar Khanepani, Bardibas-6"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KOHALPUR",
+    "value" : "83:NP-ES-KOHALPUR",
+    "name" : "Kohalpur khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KOLHUWA",
+    "value" : "155:NP-ES-KOLHUWA",
+    "name" : "Kolhuwa Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KUNDHAULI",
+    "value" : "462:NP-ES-KUNDHAULI",
+    "name" : "Kudauli Khanepani, Nawalparasi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "SHIVALAYA",
+    "value" : "9:SHIVALAYA",
+    "name" : "Kushma Shivalaya Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LAKHANPURKP",
+    "value" : "189:NP-ES-LAKHANPURKP",
+    "name" : "Lakhanpur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LALBANDI",
+    "value" : "145:NP-ES-LALBANDI",
+    "name" : "Lalbandi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LALGHAD",
+    "value" : "412:NP-ES-LALGHAD",
+    "name" : "Lalgadh Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LALIM",
+    "value" : "451:NP-ES-LALIM",
+    "name" : "Lalim Khanepani, Tanahun"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LALJHADI",
+    "value" : "515:NP-ES-LALJHADI",
+    "name" : "Laljhadi Khanepani, Kanchanpur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LAMAHI",
+    "value" : "494:NP-ES-LAMAHI",
+    "name" : "Lamahi Khanepani Upabhokta Tatha Sarsafai Sanstha"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LASUNE",
+    "value" : "204:NP-ES-LASUNE",
+    "name" : "Lasune Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LAXMINAGAR",
+    "value" : "119:NP-ES-LAXMINAGAR",
+    "name" : "Laxminagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LEKHPARSA",
+    "value" : "242:NP-ES-LEKHPARSA",
+    "name" : "Lekhapharsa Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "WATERMARK",
+    "value" : "2:WATERMARK",
+    "name" : "Lekhnath Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LEKHNATHSAHA",
+    "value" : "153:NP-ES-LEKHNATHSAHA",
+    "name" : "Lekhnath Saha Lagani Project"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LEWATARKP",
+    "value" : "458:NP-ES-LEWATARKP",
+    "name" : "Lewatar Khanepani, Chitwan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "LUBHU",
+    "value" : "16:LUBHU",
+    "name" : "Lubhoo Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LUKLA",
+    "value" : "263:NP-ES-LUKLA",
+    "name" : "Lukla Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MACHCHHEGAUN",
+    "value" : "314:NP-ES-MACHCHHEGAUN\n",
+    "name" : "Machchhegaun Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MADHUBAN",
+    "value" : "482:NP-ES-MADHUBAN",
+    "name" : "Madhuban Khanepani, Bara"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MADHUMALLA-KP",
+    "value" : "344:NP-ES-MADHUMALLA-KP",
+    "name" : "Madhumalla Brihat Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MAHADEVSTHAN",
+    "value" : "147:NP-ES-MAHADEVSTHAN",
+    "name" : "Mahadevsthan Matatirtha Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MAHERNDRAJODA",
+    "value" : "438:NP-ES-MAHERNDRAJODA",
+    "name" : "Maharanijhoda Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MAHENDRANAGAR",
+    "value" : "288:NP-ES-MAHENDRANAGAR",
+    "name" : "Mahendranagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MAHENDRANAGAR-KP",
+    "value" : "440:NP-ES-MAHENDRANAGAR-KP",
+    "name" : "Mahendranagar Khanepani, Barahachhetra Chakraghatti"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MAILIPANI",
+    "value" : "366:NP-ES-MAILIPANI",
+    "name" : "Mailipani Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MAJGAUN",
+    "value" : "393:NP-ES-MAJGAUN",
+    "name" : "Majgaun-Jahdgaun Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MANAKAMANAKP",
+    "value" : "317:NP-ES-MANAKAMANAKP",
+    "name" : "Manakamana Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "eSewa_mangadh",
+    "value" : "4:eSewa_mangadh",
+    "name" : "Mangadh Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MANGALPUR",
+    "value" : "280:NP-ES-MANGALPUR",
+    "name" : "Mangalpur khanepani ( Purano)"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MANOHARA",
+    "value" : "312:NP-ES-MANOHARA",
+    "name" : "Manohara Besi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MANTHALI",
+    "value" : "364:NP-ES-MANTHALI",
+    "name" : "Manthali Samudaik Khanepani "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MARANGCHE",
+    "value" : "489:NP-ES-MARANGCHE",
+    "name" : "Marangche Dhikurpokhari Khanepani, Kaski"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-WADAISTARIYA",
+    "value" : "171:NP-ES-WADAISTARIYA",
+    "name" : "Matikhel-Thankot Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MAWAMADHU",
+    "value" : "500:NP-ES-MAWAMADHU",
+    "name" : "Mawa Madhumalla Khanepani, Morang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MAYADEVI",
+    "value" : "406:NP-ES-MAYADEVI",
+    "name" : "Mayadevi Khanepani, Rupandehi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MEGHAULI",
+    "value" : "63:NP-ES-MEGHAULI",
+    "name" : "Meghauli Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "jarebar",
+
+    "value" : "8:jarebar",
+    "name" : "Milanchwok Jarebar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MIRCHAIYA",
+    "value" : "380:NP-ES-MIRCHAIYA",
+    "name" : "Mirchaiya Sana Sahari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MOTIPUR",
+    "value" : "84:NP-ES-MOTIPUR",
+    "name" : "Motipur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MOTIPURSEMLAR",
+    "value" : "185:NP-ES-MOTIPURSEMLAR",
+    "name" : "Motipur Semlar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MUGLIN",
+    "value" : "355:NP-ES-MUGLIN",
+    "name" : "Mugling Khanepani "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "MUKUNDA",
+    "value" : "36:MUKUNDA",
+    "name" : "Mukundapur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHANKHADEVI",
+    "value" : "205:NP-ES-SHANKHADEVI",
+    "name" : "Mulpani Sankhadevi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MUNUWA",
+    "value" : "373:NP-ES-MUNUWA",
+    "name" : "Munuwa Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MUSIKOT",
+    "value" : "164:NP-ES-MUSIKOT",
+    "name" : "Musikot Khalanga Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NABLA",
+    "value" : "358:NP-ES-NABLA",
+    "name" : "Nabla Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NAHARPUR",
+    "value" : "404:NP-ES-NAHARPUR",
+    "name" : "Naharpur Khanepani, Butwal"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-VIJAYANAGAR",
+    "value" : "95:NP-ES-VIJAYANAGAR",
+    "name" : "Namuna Shivanagar khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NARAYANI-KP",
+    "value" : "402:NP-ES-NARAYANI-KP",
+    "name" : "Narayani Saha Lagani Khanepani , Nawalaparasi "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NARAYANPUR",
+    "value" : "56:NP-ES-NARAYANPUR",
+    "name" : "Narayanpur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NARTI",
+    "value" : "219:NP-ES-NARTI",
+    "name" : "Narti Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NAUBASTHA",
+    "value" : "432:NP-ES-NAUBASTHA",
+    "name" : "Naubasta Khanepani, Banke"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NAUMULE",
+    "value" : "291:NP-ES-NAUMULE",
+    "name" : "Naumule Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-AAPCHAUR",
+    "value" : "420:NP-ES-AAPCHAUR",
+    "name" : "Naya Aapchaur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BELHANIKP",
+    "value" : "342:NP-ES-BELHANIKP",
+    "name" : "Naya Belahani Khanepani "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NAYANAIKAP",
+    "value" : "149:NP-ES-NAYANAIKAP",
+    "name" : "Naya Naikap Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NAYAGAUN",
+    "value" : "54:NP-ES-NAYAGAUN",
+    "name" : "Nayagaun Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NETRAJUNG",
+    "value" : "174:NP-ES-NETRAJUNG",
+    "name" : "Netragunj khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NIJGADH",
+    "value" : "52:NP-ES-NIJGADH",
+    "name" : "Nijgadh Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-NIRMALKHANEPANI",
+    "value" : "218:NP-ES-NIRMALKHANEPANI",
+    "name" : "Nirmal Pokhari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-Okhaldhunga",
+    "value" : "231:NP-ES-Okhaldhunga",
+    "name" : "Okhaldhunga Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-AMAWAKP",
+    "value" : "99:NP-ES-AMAWAKP",
+    "name" : "Pa. Amawa khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PADAM",
+    "value" : "172:NP-ES-PADAM",
+    "name" : "Padam pokhari khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PADAMPOKHARI",
+    "value" : "275:NP-ES-PADAMPOKHARI",
+    "name" : "Padampokhari Khanepani, Hetauda-12, Pantale"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PADAMPUR",
+    "value" : "108:NP-ES-PADAMPUR",
+    "name" : "Padampur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PAKALI",
+    "value" : "496:NP-ES-PAKALI",
+    "name" : "Pakali Khanepani, Itahari"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PAKARWASVP",
+    "value" : "338:NP-ES-PAKARWASVP",
+    "name" : "Pakarawas Bhirapani Khanepani Scheme 2"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PANAUTIKP",
+    "value" : "315:NP-ES-PANAUTIKP",
+    "name" : "Panauti Buspark Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PANBARI",
+    "value" : "215:NP-ES-PANBARI",
+    "name" : "Panbari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PANCHANAGAR",
+    "value" : "18:PANCHANAGAR",
+    "name" : "Panchanagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PANCHADHARA",
+    "value" : "258:NP-ES-PANCHADHARA",
+    "name" : "Panchdhara Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PANCHKHAL",
+    "value" : "490:NP-ES-PANCHKHAL",
+    "name" : "Panchkhal Khanepani, Kavrepalanchok"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PANDOBAZAR",
+    "value" : "55:NP-ES-PANDOBAZAR",
+    "name" : "Pandobazar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PARASIKP",
+    "value" : "203:NP-ES-PARASIKP",
+    "name" : "Parasi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PARBAT",
+    "value" : "169:NP-ES-PARBAT",
+    "name" : "Parbat Beni Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PARBATIPUR",
+    "value" : "478:NP-ES-PARBATIPUR",
+    "name" : "Parbatipur Khanepani,  Bharatpur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "PARSA",
+    "value" : "48:PARSA",
+    "name" : "Parsa Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PASCHIMKALIKA",
+    "value" : "59:NP-ES-PASCHIMKALIKA",
+    "name" : "Paschim Kalikanagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PATALEBAN",
+    "value" : "368:NP-ES-PATALEBAN",
+    "name" : "Pataleban Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PATAN-KP",
+    "value" : "423:NP-ES-PATAN-KP",
+    "name" : "Patan Bazar Brihat Khanepani, Baitadi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PATHALAIYA",
+    "value" : "492:NP-ES-PATHALAIYA",
+    "name" : "Pathalaiya Khanepani, Bara"
+  },
+
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PATHARIKP",
+    "value" : "179:NP-ES-PATHARIKP",
+    "name" : "Pathari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PABANNAGAR",
+    "value" : "391:NP-ES-PABANNAGAR",
+    "name" : "Pawannagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PHIDIM",
+    "value" : "371:NP-ES-PHIDIM",
+    "name" : "Phidim Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PULBARI",
+    "value" : "395:NP-ES-PULBARI",
+    "name" : "Phulbari Khanepani , Butwal"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PIPLE",
+    "value" : "49:NP-ES-PIPLE",
+    "name" : "Piple Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PITHUWA",
+    "value" : "266:NP-ES-PITHUWA",
+    "name" : "Pithuwa Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PRAGATINAGAR",
+    "value" : "104:NP-ES-PRAGATINAGAR",
+    "name" : "Pragatinagar khanepani - Butwal"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "khanepani_nawal",
+    "value" : "3:khanepani_nawal",
+    "name" : "Pragatinagar Khanepani - Nawalparasi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PRAGARTIKP",
+    "value" : "378:NP-ES-PRAGARTIKP",
+    "name" : "Pragatinagar Sahari Khanepani, Dang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PRAVAS",
+    "value" : "461:NP-ES-PRAVAS",
+    "name" : "Pravas Khanepani, Palpa"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "eSewa_prithvi",
+    "value" : "7:eSewa_prithvi",
+    "name" : "Prithivinarayan Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RADHAKRISHNA",
+    "value" : "210:NP-ES-RADHAKRISHNA",
+    "name" : "Radhakrishna Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RAJAHAR",
+    "value" : "88:NP-ES-RAJAHAR",
+    "name" : "Rajahar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RAJPURKP",
+    "value" : "520:NP-ES-RAJPURKP",
+    "name" : "Rajpur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RAKTEDUNGA",
+    "value" : "316:NP-ES-RAKTEDUNGA",
+    "name" : "Raktedunga Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RAMBAKHOLA",
+    "value" : "286:NP-ES-RAMBAKHOLA",
+    "name" : "Rambakhola Majhkhola Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RAMKOT",
+    "value" : "430:NP-ES-RAMKOT",
+    "name" : "Ramkot Khanepani, Dhading"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RAMNAGAR1",
+    "value" : "154:NP-ES-RAMNAGAR1",
+    "name" : "Ramnagar Brihat Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RAMNAGARK",
+    "value" : "505:NP-ES-RAMNAGARK",
+    "name" : "Ramnagar Khanepani, Kanchanpu"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RAMPUR",
+    "value" : "73:NP-ES-RAMPUR",
+    "name" : "Rampur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RANIGUNJ",
+    "value" : "319:NP-ES-RANIGUNJ",
+    "name" : "Ranigunj Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "RATNANAGAR",
+    "value" : "45:RATNANAGAR",
+    "name" : "Ratnanagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-ROLPA-KP",
+    "value" : "170:NP-ES-ROLPA-KP",
+    "name" : "Rolpa Sahari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RUDRAPUR",
+    "value" : "100:NP-ES-RUDRAPUR",
+    "name" : "Rudrapur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-RUMJATAR",
+    "value" : "190:NP-ES-RUMJATAR",
+    "name" : "Rumjatar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SADAK",
+    "value" : "168:NP-ES-SADAK",
+    "name" : "Sadak chetra khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SAINAMAINA",
+    "value" : "120:NP-ES-SAINAMAINA",
+    "name" : "Sainamaina Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SAINBU",
+    "value" : "268:NP-ES-SAINBU",
+    "name" : "Sainbu Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SAKHUWAGHAT",
+    "value" : "162:NP-ES-SAKHUWAGHAT",
+    "name" : "Sakhuwaghat Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "KATUNJE",
+    "value" : "22:KATUNJE",
+    "name" : "Salakpur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SALGHARI",
+    "value" : "276:NP-ES-SALGHARI",
+    "name" : "Salghari Khanepani Butwal-13, Rupandehi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SANDIKHARKA",
+    "value" : "70:NP-ES-SANDIKHARKA",
+    "name" : "Sandikharka khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SANOBHARYANG",
+    "value" : "335:NP-ES-SANOBHARYANG",
+    "name" : "Sano Bharyang Silandol Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PATIHANI",
+    "value" : "383:NP-ES-PATIHANI",
+    "name" : "Sano Patihani Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SANOSHREE",
+    "value" : "225:NP-ES-SANOSHREE",
+    "name" : "Sanoshree Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SASAMBHU",
+    "value" : "257:NP-ES-SASAMBHU",
+    "name" : "Sasambhu Thula Ghar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SAUFK",
+    "value" : "79:NP-ES-SAUFK",
+    "name" : "Sau Farsatikar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SAURAHA-KP",
+    "value" : "425:NP-ES-SAURAHA-KP",
+    "name" : "Sauraha Bachhauli Khanepani, Ratnanagar"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SEMLAR",
+    "value" : "105:NP-ES-SEMLAR",
+    "name" : "Semlar khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SANISCHARE",
+    "value" : "35:NP-ES-SANISCHARE",
+    "name" : "Shanischare Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "shankar",
+    "value" : "41:shankar",
+    "name" : "Shankarnagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHARDANAGAR",
+    "value" : "518:NP-ES-SHARDANAGAR",
+    "name" : "Shardanagar Jagriti Shahari Khanepani, Chitwan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SILICHUNG",
+    "value" : "186:NP-ES-SILICHUNG",
+    "name" : "Shillichung Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHIVAPARBATI",
+    "value" : "249:NP-ES-SHIVAPARBATI",
+    "name" : "Shiva Parbati Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHIVAGADHI",
+    "value" : "414:NP-ES-SHIVAGADHI",
+    "name" : "Shivagadhi Khanepani, Kapilvastu"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHIVAMANDIR",
+    "value" : "398:NP-ES-SHIVAMANDIR",
+    "name" : "Shivamandir Khanepani , Kawasoti"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHIVANAGAR",
+    "value" : "475:NP-ES-SHIVANAGAR",
+    "name" : "Shivanagar Khanepani,Chitwan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "SHIVNAGAR",
+    "value" : "23:SHIVNAGAR",
+    "name" : "Shivnagar Khanepani, Dhangadi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BABIYACHAUR",
+    "value" : "193:NP-ES-BABIYACHAUR",
+    "name" : "Shree Babiyachaur Khanepani "
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BARNE",
+    "value" : "419:NP-ES-BARNE",
+    "name" : "Shree Barne Scheme Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-BIRENDRAKP",
+    "value" : "441:NP-ES-BIRENDRAKP",
+    "name" : "Shree Birendranagar khanepani(scheme-3) , Chitwan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-DHANESHWOR",
+    "value" : "403:NP-ES-DHANESHWOR",
+    "name" : "Shree Dhaneshwor Khanepani, Dhanusha"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-Dukhahatrneshwor",
+    "value" : "449:NP-ES-Dukhahatrneshwor",
+    "name" : "Shree Dukhaharaneshwor Mahadev Khanepani, Duwakot"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GAIRIPANGA",
+    "value" : "347:NP-ES-GAIRIPANGA",
+    "name" : "Shree Gairi Pangma Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GOGLIDADAGAUN",
+    "value" : "455:NP-ES-GOGLIDADAGAUN",
+    "name" : "Shree Ghorahi-4 Gogli Dadagaun Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-GOVINDA",
+    "value" : "452:NP-ES-GOVINDA",
+    "name" : "Shree Govinda Basti Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-ARJUNDHARA",
+    "value" : "163:NP-ES-ARJUNDHARA",
+    "name" : "Shree Khudunabari Arjundhara Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-KUSUMBA",
+    "value" : "158:NP-ES-KUSUMBA",
+    "name" : "Shree Kusumba Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-LAMKI",
+    "value" : "437:NP-ES-LAMKI",
+    "name" : "Shree Lamki Sana Sahari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-MANAHARI",
+    "value" : "390:NP-ES-MANAHARI",
+    "name" : "Shree Manahari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PANCHAMI",
+    "value" : "270:NP-ES-PANCHAMI",
+    "name" : "Shree Panchami Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-PIPALDHARA",
+    "value" : "433:NP-ES-PIPALDHARA",
+    "name" : "Shree Pipaldhara Khanepani, Rupandehi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SAMAJI",
+    "value" : "367:NP-ES-SAMAJI",
+    "name" : "Shree Samaji Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHANTIBASTI",
+    "value" : "353:NP-ES-SHANTIBASTI",
+    "name" : "Shree Shanti Basti Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TINCHAPE",
+    "value" : "436:NP-ES-TINCHAPE",
+    "name" : "Shree Tinchape Khanepani, Gorkha"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHREEPUR",
+    "value" : "370:NP-ES-SHREEPUR",
+    "name" : "Shreepur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHUBHAGHAT",
+    "value" : "348:NP-ES-SHUBHAGHAT",
+    "name" : "Shubhaghat Sahari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SUKRA",
+    "value" : "176:NP-ES-SUKRA",
+    "name" : "Shukranagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SHUVAKP",
+    "value" : "244:NP-ES-SHUVAKP",
+    "name" : "Shuva Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SIDDHABHAGESHWORI",
+    "value" : "375:NP-ES-SIDDHABHAGESHWORI",
+    "name" : "SiddhaBageshwori Water Supply"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SIDDHANATH",
+    "value" : "516:NP-ES-SIDDHANATH ",
+    "name" : "Siddhantha Baijanath khanepani, Kanchanpur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SIDDHESHWOR",
+    "value" : "115:NP-ES-SIDDHESHWOR",
+    "name" : "Siddheshower Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SIDDHIPUR",
+    "value" : "320:NP-ES-SIDDHIPUR",
+    "name" : "Siddhipur khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SILAGADI",
+    "value" : "351:NP-ES-SILAGADI",
+    "name" : "Silagadi Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SIMARA",
+    "value" : "93:NP-ES-SIMARA",
+    "name" : "Simara Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SIMKHOLA",
+    "value" : "161:NP-ES-SIMKHOLA",
+    "name" : "Simkhola Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SIPADOL",
+    "value" : "255:NP-ES-SIPADOL",
+    "name" : "Sipadol Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SIRICHAUR",
+    "value" : "497:NP-ES-SIRICHAUR",
+    "name" : "Sirichaur Khanepani, Dang"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "SS-KHANEPANI",
+    "value" : "42:SS-KHANEPANI",
+    "name" : "SS Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SUDATOWN",
+    "value" : "401:NP-ES-SUDATOWN",
+    "name" : "Suda Town Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "ANANDABAN",
+    "value" : "24:ANANDABAN",
+    "name" : "Sukkad Darakh Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SUNWALKP",
+    "value" : "97:NP-ES-SUNWALKP",
+    "name" : "Sunawal Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SUNDARBAZAR",
+    "value" : "206:NP-ES-SUNDARBAZAR",
+    "name" : "Sundar Bazar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SUNDARNAGAR",
+    "value" : "350:NP-ES-SUNDARNAGAR",
+    "name" : "Sundarnagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SUNDARPUR",
+    "value" : "232:NP-ES-SUNDARPUR",
+    "name" : "Sundarpur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SUNDARTHALI",
+    "value" : "483:NP-ES-SUNDARTHALI",
+    "name" : "Sundarthali Khanepani, Bhaktapur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "SURKHET",
+    "value" : "17:SURKHET",
+    "name" : "Surkhet Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SURUNGA",
+    "value" : "107:NP-ES-SURUNGA",
+    "name" : "Surunga Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+
+    "productCode" : "NP-ES-SURYABINAYAK",
+    "value" : "27:NP-ES-SURYABINAYAK",
+    "name" : "Suryabinayak Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-SWARGADWARi",
+    "value" : "311:NP-ES-SWARGADWARi",
+    "name" : "Swargadwari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TAMGHAS",
+    "value" : "151:NP-ES-TAMGHAS",
+    "name" : "Tamghas Birhat Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TAMNAGAR",
+    "value" : "110:NP-ES-TAMNAGAR",
+    "name" : "Tamnagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TAMSARIYA",
+    "value" : "339:NP-ES-TAMSARIYA",
+    "name" : "Tamsariya Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TANKISINWARI",
+    "value" : "416:NP-ES-TANKISINWARI",
+    "name" : "Tankisinwari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TANSEN",
+    "value" : "165:NP-ES-TANSEN",
+    "name" : "Tansen Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NE-ES-TAPLEJUNG",
+    "value" : "173:NE-ES-TAPLEJUNG",
+    "name" : "Taplejung khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TARKESHWOR",
+    "value" : "182:NP-ES-TARKESHWOR",
+    "name" : "Tarakeshwor Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TARIGAU",
+    "value" : "445:NP-ES-TARIGAU",
+    "name" : "Tarigaun Haripaura Deep Boring Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-THADOKHOLA",
+    "value" : "277:NP-ES-THADOKHOLA",
+    "name" : "Thadokhola Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-THAHANAGAR",
+    "value" : "139:NP-ES-THAHANAGAR",
+    "name" : "Thaha nagar Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-THANKOT",
+    "value" : "142:NP-ES-THANKOT",
+    "name" : "Thankot Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-THAPAGAUNKP",
+    "value" : "459:NP-ES-THAPAGAUNKP",
+    "name" : "Thapagau Khanepani, Changunarayan"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-THARPU",
+    "value" : "447:NP-ES-THARPU",
+    "name" : "Tharpu Bajar Khanepani, Tanahun"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TIKAPUR",
+    "value" : "117:NP-ES-TIKAPUR",
+    "name" : "Tikapur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TIKATHALI",
+    "value" : "252:NP-ES-TIKATHALI",
+    "name" : "Tikathali khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TILKENIKP",
+    "value" : "243:NP-ES-TILKENIKP",
+    "name" : "Tilkeni Matena Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TILTOTTAMA",
+    "value" : "465:NP-ES-TILTOTTAMA",
+    "name" : "Tilottama Khanepani, Rupandehi"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TINDHARA",
+    "value" : "318:NP-ES-TINDHARA",
+    "name" : "Tindhara Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TINTHANA",
+    "value" : "148:NP-ES-TINTHANA",
+    "name" : "Tinthana Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TOKHA",
+    "value" : "198:NP-ES-TOKHA",
+    "name" : "Tokha Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TORIBARI",
+    "value" : "446:NP-ES-TORIBARI",
+    "name" : "Toribari Khanepani, Barahachhetra"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TRIYUGA",
+    "value" : "75:NP-ES-TRIYUGA",
+    "name" : "Triyuga Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TULSIPUR",
+    "value" : "57:NP-ES-TULSIPUR",
+    "name" : "Tulsipur Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-TUMOCHODUGUREKP",
+    "value" : "460:NP-ES-TUMOCHODUGUREKP",
+    "name" : "Tumocho Dugure Chokha Khanepani, Bhaktapur"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "NP-ES-URLABARI",
+    "value" : "80:NP-ES-URLABARI",
+    "name" : "Urlabari Khanepani"
+  },
+  {
+    "type" : "esewa_watermark",
+    "productCode" : "WALING",
+    "value" : "38:WALING",
+    "name" : "Waling Khanepani"
+  },
+  {
+    "type" : "esewa_h2o",
+    "productCode" : "NP-ES-KAHUN",
+    "value" : "178:34",
+    "name" : "Brihat Kahun Khanepani"
+  },
+  {
+    "type" : "esewa_h2o",
+    "productCode" : "itahari-khanepani",
+    "value" : "1:2",
+    "name" : "Itahari Khanepani"
+  },
+  {
+    "type" : "esewa_hetauda",
+    "productCode" : "NP-ES-HETAUDA-KHANEPANI",
+    "value" : "Hetauda Khanepani",
+    "name" : "Hetauda Khanepani"
+  },
+  {
+    "type" : "PLASMA_KHANEPANI",
+    "productCode" : "TST",
+    "value" : "444:TST",
+    "name" : "eSewa Test Counter"
+  }
+]

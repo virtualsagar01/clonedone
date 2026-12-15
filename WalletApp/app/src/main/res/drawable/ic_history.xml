@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Outer circular refresh arc matching BalanceCard refresh icon -->
+    <path
+        android:pathData="M18.6,8.2 A7.8,7.8 0 1,0 19.6,13.6"
+        android:strokeColor="#C4CDD4"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M16.2,8.4 H19.2 V5.4"
+        android:strokeColor="#C4CDD4"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M12,8.6 A3.4,3.4 0 1,1 12,15.4 A3.4,3.4 0 1,1 12,8.6 Z"
+        android:fillColor="#73D358" />
+</vector>

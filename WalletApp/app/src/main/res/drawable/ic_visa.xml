@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="24dp"
+    android:viewportWidth="36"
+    android:viewportHeight="24">
+    <!-- Clean VISA wordmark for white WE ACCEPT strip -->
+    <path
+        android:pathData="M3.5,8 L7,16 L10.5,8"
+        android:strokeColor="#1A1F71"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M13.5,8 V16"
+        android:strokeColor="#1A1F71"
+        android:strokeWidth="2.3"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M22,8.8 C21,8 17.5,8 17.5,9.8 C17.5,11.8 22.2,11.6 22.2,14 C22.2,15.8 18.5,16.2 17,15.2"
+        android:strokeColor="#1A1F71"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M25.5,16 L28.5,8 L31.5,16 M26.5,13.3 H30.5"
+        android:strokeColor="#1A1F71"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
